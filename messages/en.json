@@ -698,7 +698,46 @@
             "title": "Not just holidays",
             "body": "Besides tourists, Desenzano attracts business travellers: frequent short stays and a fuller calendar."
           }
-        ]
+        ],
+        "local": {
+          "area": "We work across the whole comune: the old town with the old harbour, the castle and the lakefront; Rivoltella, on the lake towards Sirmione, with its small marina and beaches; San Martino della Battaglia, inland among the Lugana vineyards; Centenaro, Montonale and the hills. Our office in Peschiera del Garda is about 20 minutes away, so we are on site quickly for guests and for anything unexpected.",
+          "houses": [
+            {
+              "title": "Apartments in the town centre and near the station",
+              "body": "The harbour, restaurants and nightlife within walking distance, and the train on the Milan–Venice line: couples, weekenders and business travellers book them, and they do well for much of the year."
+            },
+            {
+              "title": "Homes near the lake in Rivoltella",
+              "body": "Between the beaches, the marina and the cycle path towards Sirmione: families and couples book them for week-long stays from spring to autumn."
+            },
+            {
+              "title": "Homes with a garden and pool inland",
+              "body": "In San Martino della Battaglia and the hills, among the Lugana vineyards: families and groups look for space and quiet, at the highest rates in the area."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Do you manage homes across the whole comune of Desenzano?",
+              "a": "Yes: the old town, the lakefront, Rivoltella, San Martino della Battaglia, Centenaro, Montonale and the hills. Our office in Peschiera del Garda is about 20 minutes away."
+            },
+            {
+              "q": "Does renting in Desenzano work outside the summer?",
+              "a": "Yes. It is the largest town on the southern lake: the station, the motorway, Verona and Brescia airports nearby, events and nightlife bring guests for much of the year, including weekends and business stays. With prices updated every day we make the most of every period."
+            },
+            {
+              "q": "Who welcomes the guests and looks after the home?",
+              "a": "Our own team: guest welcome, assistance at any hour, cleaning and a check of the home after every departure. From Peschiera we are about 20 minutes away, so we can step in quickly when needed."
+            },
+            {
+              "q": "How much can a home in Desenzano del Garda earn?",
+              "a": "It depends on location, size and amenities: the old town and the lakefront, a pool and a lake view weigh heavily on the price. With the free valuation we send you an estimate for your home within 48 hours. Meanwhile, read our <a href=\"/en/guide/how-much-lake-garda-home-earns\" class=\"underline\">guide to what a Lake Garda home earns</a>."
+            },
+            {
+              "q": "What do I need to rent out a home in Desenzano del Garda?",
+              "a": "You need the CIN (Italy's national rental code) and a few mandatory notifications (police guest registration, ISTAT, the town hall). If the home is not yet compliant, we take care of it before listing it. Everything is explained in our <a href=\"/en/guide/cin-suap-short-term-rentals-italy\" class=\"underline\">guide to CIN and SUAP</a>."
+            }
+          ]
+        }
       },
       "padenghe-sul-garda": {
         "intro1": "Padenghe sul Garda, in the heart of the Valtènesi, is for those who want peace and quiet: the castle, the hills of olive groves and vineyards and the villas with pools attract guests looking to relax away from the crowds.",

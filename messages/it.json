@@ -698,7 +698,46 @@
             "title": "Non solo vacanze",
             "body": "Oltre ai turisti, Desenzano attira chi viaggia per lavoro: soggiorni brevi frequenti e calendario più pieno."
           }
-        ]
+        ],
+        "local": {
+          "area": "Lavoriamo in tutto il comune: il centro storico con il porto vecchio, il castello e il lungolago; Rivoltella, sul lago verso Sirmione, con il suo porticciolo e le spiagge; San Martino della Battaglia, nell'entroterra tra i vigneti del Lugana; Centenaro, Montonale e le zone collinari. La nostra sede di Peschiera del Garda è a circa 20 minuti: per gli ospiti e per gli imprevisti siamo sul posto in fretta.",
+          "houses": [
+            {
+              "title": "Appartamenti in centro e vicino alla stazione",
+              "body": "Porto, ristoranti e vita serale a due passi, e il treno sulla linea Milano–Venezia: piacciono a coppie, weekend e a chi viaggia per lavoro, e lavorano bene per buona parte dell'anno."
+            },
+            {
+              "title": "Case vicino al lago a Rivoltella",
+              "body": "Tra spiagge, porticciolo e ciclabile verso Sirmione: famiglie e coppie le prenotano per soggiorni di una settimana, da primavera ad autunno."
+            },
+            {
+              "title": "Case con giardino e piscina nell'entroterra",
+              "body": "A San Martino della Battaglia e sulle colline, tra i vigneti del Lugana: famiglie e gruppi cercano spazio e tranquillità, con le tariffe più alte della zona."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Gestite case in tutto il comune di Desenzano?",
+              "a": "Sì: centro storico, lungolago, Rivoltella, San Martino della Battaglia, Centenaro, Montonale e le zone collinari. La nostra sede di Peschiera del Garda è a circa 20 minuti."
+            },
+            {
+              "q": "A Desenzano si affitta anche fuori stagione?",
+              "a": "Sì. È la cittadina più grande del basso lago: stazione, autostrada, aeroporti di Verona e Brescia vicini, eventi e vita serale portano ospiti per buona parte dell'anno, compresi weekend e soggiorni per lavoro. Con i prezzi aggiornati ogni giorno sfruttiamo ogni periodo."
+            },
+            {
+              "q": "Chi accoglie gli ospiti e si occupa della casa?",
+              "a": "Il nostro team: accoglienza degli ospiti, assistenza a qualsiasi ora, pulizie e controllo della casa dopo ogni partenza. Da Peschiera siamo a circa 20 minuti, quindi se serve interveniamo in fretta."
+            },
+            {
+              "q": "Quanto può rendere una casa a Desenzano del Garda?",
+              "a": "Dipende da posizione, dimensioni e servizi: centro e lungolago, piscina e vista lago pesano molto sul prezzo. Con la valutazione gratuita ti mandiamo entro 48 ore una stima per la tua casa. Intanto puoi leggere la nostra <a href=\"/it/guide/quanto-rende-casa-lago-di-garda\" class=\"underline\">guida su quanto rende una casa sul Garda</a>."
+            },
+            {
+              "q": "Cosa serve per affittare casa a Desenzano del Garda?",
+              "a": "Servono il CIN e alcune comunicazioni obbligatorie (Questura, ISTAT, Comune). Se la casa non è ancora in regola, ce ne occupiamo noi prima di pubblicarla. Trovi tutto nella nostra <a href=\"/it/guide/cin-suap-affitti-brevi\" class=\"underline\">guida su CIN e SUAP</a>."
+            }
+          ]
+        }
       },
       "padenghe-sul-garda": {
         "intro1": "Padenghe sul Garda, nel cuore della Valtènesi, è la scelta di chi cerca tranquillità: il castello, le colline di ulivi e vigneti e le ville con piscina attirano ospiti che vogliono relax lontano dalla folla.",

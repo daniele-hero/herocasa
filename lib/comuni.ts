@@ -58,6 +58,7 @@ export const FRAZIONI: Partial<Record<ComuneSlug, string[]>> = {
   lazise: ['Pacengo', 'Colà'],
   'castelnuovo-del-garda': ['Cavalcaselle', 'Sandrà', 'Oliosi'],
   bardolino: ['Cisano', 'Calmasino'],
+  'desenzano-del-garda': ['Rivoltella', 'San Martino della Battaglia'],
 };
 
 export const COMUNE_SLUGS = Object.keys(COMUNI) as ComuneSlug[];

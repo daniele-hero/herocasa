@@ -698,7 +698,46 @@
             "title": "Nicht nur Urlaub",
             "body": "Neben Touristen kommen auch Geschäftsreisende nach Desenzano: häufige Kurzaufenthalte und ein vollerer Kalender."
           }
-        ]
+        ],
+        "local": {
+          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt mit dem alten Hafen, der Burg und der Seepromenade; in Rivoltella, am See Richtung Sirmione, mit kleinem Hafen und Stränden; in San Martino della Battaglia, im Hinterland zwischen den Lugana-Weinbergen; in Centenaro, Montonale und den Hügeln. Unser Büro in Peschiera del Garda ist etwa 20 Minuten entfernt: Für Gäste und bei Unvorhergesehenem sind wir schnell vor Ort.",
+          "houses": [
+            {
+              "title": "Wohnungen im Zentrum und nahe dem Bahnhof",
+              "body": "Hafen, Restaurants und Abendleben zu Fuß, dazu der Zug auf der Strecke Mailand–Venedig: Paare, Wochenendgäste und Geschäftsreisende buchen sie, und sie laufen einen Großteil des Jahres gut."
+            },
+            {
+              "title": "Häuser in Seenähe in Rivoltella",
+              "body": "Zwischen Stränden, Hafen und Radweg Richtung Sirmione: Familien und Paare buchen sie für eine Woche, vom Frühjahr bis in den Herbst."
+            },
+            {
+              "title": "Häuser mit Garten und Pool im Hinterland",
+              "body": "In San Martino della Battaglia und in den Hügeln, zwischen den Lugana-Weinbergen: Familien und Gruppen suchen Platz und Ruhe und zahlen die höchsten Preise der Gegend."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Verwalten Sie Häuser in der ganzen Gemeinde Desenzano?",
+              "a": "Ja: Altstadt, Seepromenade, Rivoltella, San Martino della Battaglia, Centenaro, Montonale und die Hügel. Unser Büro in Peschiera del Garda ist etwa 20 Minuten entfernt."
+            },
+            {
+              "q": "Lohnt sich die Vermietung in Desenzano auch außerhalb des Sommers?",
+              "a": "Ja. Desenzano ist die größte Stadt am südlichen See: Bahnhof, Autobahn, die Flughäfen Verona und Brescia in der Nähe, Veranstaltungen und Abendleben bringen einen Großteil des Jahres Gäste, auch für Wochenenden und Geschäftsreisen. Mit täglich angepassten Preisen nutzen wir jede Saison."
+            },
+            {
+              "q": "Wer empfängt die Gäste und kümmert sich um das Haus?",
+              "a": "Unser eigenes Team: Empfang der Gäste, Betreuung rund um die Uhr, Reinigung und Kontrolle des Hauses nach jeder Abreise. Von Peschiera sind wir etwa 20 Minuten entfernt und greifen bei Bedarf schnell ein."
+            },
+            {
+              "q": "Wie viel bringt ein Ferienhaus in Desenzano del Garda?",
+              "a": "Das hängt von Lage, Größe und Ausstattung ab: Altstadt und Seepromenade, Pool und Seeblick wirken sich stark auf den Preis aus. Mit der kostenlosen Bewertung schicken wir Ihnen innerhalb von 48 Stunden eine Schätzung für Ihr Haus. Bis dahin finden Sie mehr in unserem <a href=\"/de/ratgeber/was-bringt-ferienhaus-gardasee\" class=\"underline\">Ratgeber, was ein Ferienhaus am Gardasee bringt</a>."
+            },
+            {
+              "q": "Was brauche ich, um ein Haus in Desenzano del Garda zu vermieten?",
+              "a": "Sie brauchen den CIN (den nationalen Identifikationscode) und einige Pflichtmeldungen (Questura, ISTAT, Gemeinde). Ist das Haus noch nicht so weit, kümmern wir uns darum, bevor wir es veröffentlichen. Alles Wichtige steht in unserem <a href=\"/de/ratgeber/cin-suap-ferienvermietung-italien\" class=\"underline\">Ratgeber zu CIN und SUAP</a>."
+            }
+          ]
+        }
       },
       "padenghe-sul-garda": {
         "intro1": "Padenghe sul Garda im Herzen der Valtènesi ist die Wahl für alle, die Ruhe suchen: die Burg, die Hügel mit Olivenhainen und Weinbergen und die Villen mit Pool ziehen Gäste an, die abseits des Trubels entspannen möchten.",
