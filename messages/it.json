@@ -700,7 +700,7 @@
           }
         ],
         "local": {
-          "area": "Lavoriamo in tutto il comune: il centro storico con il porto vecchio, il castello e il lungolago; Rivoltella, sul lago verso Sirmione, con il suo porticciolo e le spiagge; San Martino della Battaglia, nell'entroterra tra i vigneti del Lugana; Centenaro, Montonale e le zone collinari. La nostra sede di Peschiera del Garda è a circa 20 minuti: per gli ospiti e per gli imprevisti siamo sul posto in fretta.",
+          "area": "Lavoriamo in tutto il comune: il centro storico con il porto vecchio, il castello e il lungolago; Rivoltella, sul lago verso Sirmione, con il suo porticciolo e le spiagge; San Martino della Battaglia, nell'entroterra tra i vigneti del Lugana; Centenaro, Montonale e le zone collinari. Per gli ospiti e per gli imprevisti siamo sul posto in fretta.",
           "houses": [
             {
               "title": "Appartamenti in centro e vicino alla stazione",
@@ -718,7 +718,7 @@
           "faq": [
             {
               "q": "Gestite case in tutto il comune di Desenzano?",
-              "a": "Sì: centro storico, lungolago, Rivoltella, San Martino della Battaglia, Centenaro, Montonale e le zone collinari. La nostra sede di Peschiera del Garda è a circa 20 minuti."
+              "a": "Sì: centro storico, lungolago, Rivoltella, San Martino della Battaglia, Centenaro, Montonale e le zone collinari."
             },
             {
               "q": "A Desenzano si affitta anche fuori stagione?",
@@ -726,7 +726,7 @@
             },
             {
               "q": "Chi accoglie gli ospiti e si occupa della casa?",
-              "a": "Il nostro team: accoglienza degli ospiti, assistenza a qualsiasi ora, pulizie e controllo della casa dopo ogni partenza. Da Peschiera siamo a circa 20 minuti, quindi se serve interveniamo in fretta."
+              "a": "Il nostro team: accoglienza degli ospiti, assistenza a qualsiasi ora, pulizie e controllo della casa dopo ogni partenza. Se serve, interveniamo in fretta."
             },
             {
               "q": "Quanto può rendere una casa a Desenzano del Garda?",
@@ -771,7 +771,46 @@
             "title": "Tra Bardolino e Punta San Vigilio",
             "body": "Ciclabile, spiagge e locali a pochi passi: ideale per soggiorni da una settimana."
           }
-        ]
+        ],
+        "local": {
+          "area": "Lavoriamo in tutto il comune: il centro storico e il lungolago sul golfo; Punta San Vigilio e la Baia delle Sirene, verso Torri; le colline alle spalle del paese, verso la Rocca di Garda, tra ulivi e vigneti. Per gli ospiti e per gli imprevisti siamo sul posto in fretta.",
+          "houses": [
+            {
+              "title": "Appartamenti in centro e sul lungolago",
+              "body": "A due passi dal golfo, dai ristoranti e dalla ciclabile verso Bardolino: coppie e famiglie li prenotano per una settimana, da primavera ad autunno."
+            },
+            {
+              "title": "Case con vista lago in collina",
+              "body": "Sulle colline verso la Rocca la vista sul golfo vale molto: piacciono soprattutto agli ospiti da Germania e Austria, con tariffe alte."
+            },
+            {
+              "title": "Case con giardino e piscina tra gli ulivi",
+              "body": "Famiglie e gruppi cercano spazio, tranquillità e il lago a pochi minuti: piscina e parcheggio fanno una grande differenza sul prezzo."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Gestite case in tutto il comune di Garda?",
+              "a": "Sì: centro storico, lungolago, Punta San Vigilio, la Baia delle Sirene e le colline verso la Rocca."
+            },
+            {
+              "q": "Gli ospiti a Garda vengono anche dall'estero?",
+              "a": "Sì, molti: Garda è uno dei nomi più cercati da chi arriva da Germania e Austria. Per questo pubblichiamo gli annunci in più lingue e rispondiamo in fretta, anche in tedesco e in inglese."
+            },
+            {
+              "q": "Chi accoglie gli ospiti e si occupa della casa?",
+              "a": "Il nostro team: accoglienza degli ospiti, assistenza a qualsiasi ora, pulizie e controllo della casa dopo ogni partenza. Se serve, interveniamo in fretta."
+            },
+            {
+              "q": "Quanto può rendere una casa a Garda?",
+              "a": "Dipende da posizione, dimensioni e servizi: centro e lungolago, piscina e vista lago pesano molto sul prezzo. Con la valutazione gratuita ti mandiamo entro 48 ore una stima per la tua casa. Intanto puoi leggere la nostra <a href=\"/it/guide/quanto-rende-casa-lago-di-garda\" class=\"underline\">guida su quanto rende una casa sul Garda</a>."
+            },
+            {
+              "q": "Cosa serve per affittare casa a Garda?",
+              "a": "Servono il CIN e alcune comunicazioni obbligatorie (Questura, ISTAT, Comune). Se la casa non è ancora in regola, ce ne occupiamo noi prima di pubblicarla. Trovi tutto nella nostra <a href=\"/it/guide/cin-suap-affitti-brevi\" class=\"underline\">guida su CIN e SUAP</a>."
+            }
+          ]
+        }
       },
       "torri-del-benaco": {
         "intro1": "Torri del Benaco, con il castello scaligero affacciato sul porto e il traghetto per la sponda bresciana, è la scelta di chi cerca un borgo autentico e tranquillo, con il Monte Baldo alle spalle.",
@@ -788,7 +827,46 @@
             "title": "Viste sul lago",
             "body": "Case con terrazza o vista lago sono tra le più richieste e reggono prezzi più alti."
           }
-        ]
+        ],
+        "local": {
+          "area": "Lavoriamo in tutto il comune: il borgo con il castello scaligero, il porto e il lungolago; Pai, sul lago verso Brenzone, tranquilla e con le spiagge; Albisano, in collina, con la terrazza sul lago tra le più belle della sponda; Crero e le zone tra gli ulivi. Per le piccole urgenze lavoriamo con artigiani di fiducia della zona.",
+          "houses": [
+            {
+              "title": "Appartamenti nel borgo e vicino al porto",
+              "body": "Castello, porto e ristoranti a due passi, e il traghetto per la sponda bresciana: coppie e ospiti stranieri li prenotano per una settimana, da primavera ad autunno."
+            },
+            {
+              "title": "Case con vista lago ad Albisano",
+              "body": "Dalla collina si vede il lago fino alla sponda opposta: la vista è ciò che gli ospiti cercano di più, e sostiene le tariffe più alte."
+            },
+            {
+              "title": "Case sul lago a Pai",
+              "body": "Tranquillità, spiagge e accesso diretto all'acqua: piacciono a famiglie e a chi cerca riposo, e restano più notti."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Gestite case in tutto il comune di Torri del Benaco?",
+              "a": "Sì: il borgo, il lungolago, Pai, Albisano, Crero e le zone in collina."
+            },
+            {
+              "q": "Che ospiti arrivano a Torri del Benaco?",
+              "a": "Soprattutto coppie e famiglie, molte da Germania, Austria e Nord Europa, che cercano un borgo tranquillo con il lago e il Monte Baldo. Soggiornano spesso una settimana o più, da primavera ad autunno."
+            },
+            {
+              "q": "Chi accoglie gli ospiti e si occupa della casa?",
+              "a": "Il nostro team: accoglienza degli ospiti, assistenza a qualsiasi ora, pulizie e controllo della casa dopo ogni partenza. Per le piccole urgenze lavoriamo con artigiani di fiducia della zona."
+            },
+            {
+              "q": "Quanto può rendere una casa a Torri del Benaco?",
+              "a": "Dipende da posizione, dimensioni e servizi: centro e lungolago, piscina e vista lago pesano molto sul prezzo. Con la valutazione gratuita ti mandiamo entro 48 ore una stima per la tua casa. Intanto puoi leggere la nostra <a href=\"/it/guide/quanto-rende-casa-lago-di-garda\" class=\"underline\">guida su quanto rende una casa sul Garda</a>."
+            },
+            {
+              "q": "Cosa serve per affittare casa a Torri del Benaco?",
+              "a": "Servono il CIN e alcune comunicazioni obbligatorie (Questura, ISTAT, Comune). Se la casa non è ancora in regola, ce ne occupiamo noi prima di pubblicarla. Trovi tutto nella nostra <a href=\"/it/guide/cin-suap-affitti-brevi\" class=\"underline\">guida su CIN e SUAP</a>."
+            }
+          ]
+        }
       },
       "malcesine": {
         "intro1": "Malcesine unisce il castello scaligero sull'acqua alla funivia del Monte Baldo: vela, windsurf, bici e trekking portano ospiti attivi dalla primavera all'autunno, molti da Germania, Austria e Paesi Bassi.",
@@ -805,7 +883,46 @@
             "title": "Ospiti dal Nord Europa",
             "body": "Il pubblico tedesco e olandese è fedele e prenota con largo anticipo."
           }
-        ]
+        ],
+        "local": {
+          "area": "Lavoriamo in tutto il comune: il centro storico sotto il castello scaligero e il porto; Cassone, piccolo borgo sul lago verso sud; Navene e Val di Sogno, con le spiagge e le baie più tranquille; le zone in collina ai piedi del Monte Baldo. Per le piccole urgenze lavoriamo con artigiani di fiducia della zona.",
+          "houses": [
+            {
+              "title": "Appartamenti in centro storico",
+              "body": "Castello, porto, funivia e ristoranti a piedi: coppie e sportivi li prenotano per soggiorni attivi, da aprile a ottobre."
+            },
+            {
+              "title": "Case con vista lago in collina",
+              "body": "Ai piedi del Monte Baldo la vista sul lago è aperta e spettacolare: piacciono a famiglie e gruppi dal Nord Europa, con le tariffe più alte."
+            },
+            {
+              "title": "Case vicino al lago a Cassone, Navene e Val di Sogno",
+              "body": "Spiagge, vela e windsurf a pochi passi: chi viene per lo sport cerca spazio per bici e attrezzatura, e prenota anche in primavera e autunno."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Gestite case in tutto il comune di Malcesine?",
+              "a": "Sì: centro storico, lungolago, Cassone, Navene, Val di Sogno e le zone in collina. In zona lavoriamo con artigiani di fiducia."
+            },
+            {
+              "q": "A Malcesine la stagione è più lunga?",
+              "a": "Sì. Vela, windsurf, bici e trekking sul Monte Baldo portano ospiti attivi già in primavera e fino all'autunno, molti da Germania, Austria e Paesi Bassi. Con i prezzi aggiornati ogni giorno sfruttiamo anche questi mesi."
+            },
+            {
+              "q": "Chi accoglie gli ospiti e si occupa della casa?",
+              "a": "Il nostro team: accoglienza degli ospiti, assistenza a qualsiasi ora, pulizie e controllo della casa dopo ogni partenza. Per le piccole urgenze lavoriamo con artigiani di fiducia della zona."
+            },
+            {
+              "q": "Quanto può rendere una casa a Malcesine?",
+              "a": "Dipende da posizione, dimensioni e servizi: centro e lungolago, piscina e vista lago pesano molto sul prezzo. Con la valutazione gratuita ti mandiamo entro 48 ore una stima per la tua casa. Intanto puoi leggere la nostra <a href=\"/it/guide/quanto-rende-casa-lago-di-garda\" class=\"underline\">guida su quanto rende una casa sul Garda</a>."
+            },
+            {
+              "q": "Cosa serve per affittare casa a Malcesine?",
+              "a": "Servono il CIN e alcune comunicazioni obbligatorie (Questura, ISTAT, Comune). Se la casa non è ancora in regola, ce ne occupiamo noi prima di pubblicarla. Trovi tutto nella nostra <a href=\"/it/guide/cin-suap-affitti-brevi\" class=\"underline\">guida su CIN e SUAP</a>."
+            }
+          ]
+        }
       },
       "salo": {
         "intro1": "Salò ha uno dei lungolaghi più eleganti del Garda e un centro vivo tutto l'anno: negozi, ristoranti, eventi e la vicinanza al Vittoriale attirano ospiti che cercano qualità e comodità.",

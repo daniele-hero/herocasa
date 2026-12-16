@@ -700,7 +700,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the old town with the old harbour, the castle and the lakefront; Rivoltella, on the lake towards Sirmione, with its small marina and beaches; San Martino della Battaglia, inland among the Lugana vineyards; Centenaro, Montonale and the hills. Our office in Peschiera del Garda is about 20 minutes away, so we are on site quickly for guests and for anything unexpected.",
+          "area": "We work across the whole comune: the old town with the old harbour, the castle and the lakefront; Rivoltella, on the lake towards Sirmione, with its small marina and beaches; San Martino della Battaglia, inland among the Lugana vineyards; Centenaro, Montonale and the hills. We are on site quickly for guests and for anything unexpected.",
           "houses": [
             {
               "title": "Apartments in the town centre and near the station",
@@ -718,7 +718,7 @@
           "faq": [
             {
               "q": "Do you manage homes across the whole comune of Desenzano?",
-              "a": "Yes: the old town, the lakefront, Rivoltella, San Martino della Battaglia, Centenaro, Montonale and the hills. Our office in Peschiera del Garda is about 20 minutes away."
+              "a": "Yes: the old town, the lakefront, Rivoltella, San Martino della Battaglia, Centenaro, Montonale and the hills."
             },
             {
               "q": "Does renting in Desenzano work outside the summer?",
@@ -726,7 +726,7 @@
             },
             {
               "q": "Who welcomes the guests and looks after the home?",
-              "a": "Our own team: guest welcome, assistance at any hour, cleaning and a check of the home after every departure. From Peschiera we are about 20 minutes away, so we can step in quickly when needed."
+              "a": "Our own team: guest welcome, assistance at any hour, cleaning and a check of the home after every departure. We can step in quickly when needed."
             },
             {
               "q": "How much can a home in Desenzano del Garda earn?",
@@ -771,7 +771,46 @@
             "title": "Between Bardolino and Punta San Vigilio",
             "body": "Cycle path, beaches and restaurants nearby: ideal for week-long stays."
           }
-        ]
+        ],
+        "local": {
+          "area": "We work across the whole comune: the old town and the lakefront on the bay; Punta San Vigilio and the Baia delle Sirene, towards Torri; the hills behind the town, towards the Rocca di Garda, among olive groves and vineyards. We are on site quickly for guests and for anything unexpected.",
+          "houses": [
+            {
+              "title": "Apartments in the old town and on the lakefront",
+              "body": "A short walk from the bay, the restaurants and the cycle path to Bardolino: couples and families book them for a week, from spring to autumn."
+            },
+            {
+              "title": "Homes with a lake view in the hills",
+              "body": "On the hills towards the Rocca, the view over the bay is worth a lot: guests from Germany and Austria love them, and rates are high."
+            },
+            {
+              "title": "Homes with a garden and pool among the olive groves",
+              "body": "Families and groups look for space, quiet and the lake a few minutes away: a pool and parking make a big difference to the price."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Do you manage homes across the whole comune of Garda?",
+              "a": "Yes: the old town, the lakefront, Punta San Vigilio, the Baia delle Sirene and the hills towards the Rocca."
+            },
+            {
+              "q": "Do guests in Garda come from abroad too?",
+              "a": "Yes, many: Garda is one of the most searched names for guests from Germany and Austria. That is why we publish listings in several languages and reply quickly, in German and English too."
+            },
+            {
+              "q": "Who welcomes the guests and looks after the home?",
+              "a": "Our own team: guest welcome, assistance at any hour, cleaning and a check of the home after every departure. We can step in quickly when needed."
+            },
+            {
+              "q": "How much can a home in Garda earn?",
+              "a": "It depends on location, size and amenities: the old town and the lakefront, a pool and a lake view weigh heavily on the price. With the free valuation we send you an estimate for your home within 48 hours. Meanwhile, read our <a href=\"/en/guide/how-much-lake-garda-home-earns\" class=\"underline\">guide to what a Lake Garda home earns</a>."
+            },
+            {
+              "q": "What do I need to rent out a home in Garda?",
+              "a": "You need the CIN (Italy's national rental code) and a few mandatory notifications (police guest registration, ISTAT, the town hall). If the home is not yet compliant, we take care of it before listing it. Everything is explained in our <a href=\"/en/guide/cin-suap-short-term-rentals-italy\" class=\"underline\">guide to CIN and SUAP</a>."
+            }
+          ]
+        }
       },
       "torri-del-benaco": {
         "intro1": "Torri del Benaco, with its Scaliger castle on the harbour and the ferry to the Brescia shore, is for guests who want an authentic, quiet village with Monte Baldo behind it.",
@@ -788,7 +827,46 @@
             "title": "Lake views",
             "body": "Homes with a terrace or lake view are among the most requested and command higher prices."
           }
-        ]
+        ],
+        "local": {
+          "area": "We work across the whole comune: the village with its Scaliger castle, the harbour and the lakefront; Pai, on the lake towards Brenzone, quiet and with beaches; Albisano, in the hills, with one of the finest terraces over the lake; Crero and the areas among the olive groves. For small emergencies we work with trusted local tradespeople.",
+          "houses": [
+            {
+              "title": "Apartments in the village and near the harbour",
+              "body": "The castle, the harbour and the restaurants a short walk away, plus the ferry to the Brescia shore: couples and international guests book them for a week, from spring to autumn."
+            },
+            {
+              "title": "Homes with a lake view in Albisano",
+              "body": "From the hill you see the lake right across to the other shore: the view is what guests look for most, and it supports the highest rates."
+            },
+            {
+              "title": "Homes on the lake in Pai",
+              "body": "Quiet, beaches and direct access to the water: families and guests looking for rest love them, and stay longer."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Do you manage homes across the whole comune of Torri del Benaco?",
+              "a": "Yes: the village, the lakefront, Pai, Albisano, Crero and the hills."
+            },
+            {
+              "q": "What guests come to Torri del Benaco?",
+              "a": "Mostly couples and families, many from Germany, Austria and northern Europe, looking for a quiet village with the lake and Monte Baldo. They often stay a week or more, from spring to autumn."
+            },
+            {
+              "q": "Who welcomes the guests and looks after the home?",
+              "a": "Our own team: guest welcome, assistance at any hour, cleaning and a check of the home after every departure. For small emergencies we work with trusted local tradespeople."
+            },
+            {
+              "q": "How much can a home in Torri del Benaco earn?",
+              "a": "It depends on location, size and amenities: the old town and the lakefront, a pool and a lake view weigh heavily on the price. With the free valuation we send you an estimate for your home within 48 hours. Meanwhile, read our <a href=\"/en/guide/how-much-lake-garda-home-earns\" class=\"underline\">guide to what a Lake Garda home earns</a>."
+            },
+            {
+              "q": "What do I need to rent out a home in Torri del Benaco?",
+              "a": "You need the CIN (Italy's national rental code) and a few mandatory notifications (police guest registration, ISTAT, the town hall). If the home is not yet compliant, we take care of it before listing it. Everything is explained in our <a href=\"/en/guide/cin-suap-short-term-rentals-italy\" class=\"underline\">guide to CIN and SUAP</a>."
+            }
+          ]
+        }
       },
       "malcesine": {
         "intro1": "Malcesine pairs a Scaliger castle on the water with the Monte Baldo cable car: sailing, windsurfing, cycling and hiking bring active guests from spring to autumn, many from Germany, Austria and the Netherlands.",
@@ -805,7 +883,46 @@
             "title": "Guests from northern Europe",
             "body": "German and Dutch guests are loyal and book well in advance."
           }
-        ]
+        ],
+        "local": {
+          "area": "We work across the whole comune: the old town below the Scaliger castle and the harbour; Cassone, a small village on the lake to the south; Navene and Val di Sogno, with the quietest beaches and bays; the hillside at the foot of Monte Baldo. For small emergencies we work with trusted local tradespeople.",
+          "houses": [
+            {
+              "title": "Apartments in the old town",
+              "body": "The castle, the harbour, the cable car and the restaurants on foot: couples and sporty guests book them for active stays, from April to October."
+            },
+            {
+              "title": "Homes with a lake view on the hillside",
+              "body": "At the foot of Monte Baldo the view over the lake is wide and spectacular: families and groups from northern Europe love them, at the highest rates."
+            },
+            {
+              "title": "Homes near the lake in Cassone, Navene and Val di Sogno",
+              "body": "Beaches, sailing and windsurfing a few steps away: guests who come for sport want room for bikes and gear, and book in spring and autumn too."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Do you manage homes across the whole comune of Malcesine?",
+              "a": "Yes: the old town, the lakefront, Cassone, Navene, Val di Sogno and the hillside. Locally we work with trusted tradespeople."
+            },
+            {
+              "q": "Is the season longer in Malcesine?",
+              "a": "Yes. Sailing, windsurfing, cycling and hiking on Monte Baldo bring active guests from spring into autumn, many from Germany, Austria and the Netherlands. With prices updated every day we make the most of these months too."
+            },
+            {
+              "q": "Who welcomes the guests and looks after the home?",
+              "a": "Our own team: guest welcome, assistance at any hour, cleaning and a check of the home after every departure. For small emergencies we work with trusted local tradespeople."
+            },
+            {
+              "q": "How much can a home in Malcesine earn?",
+              "a": "It depends on location, size and amenities: the old town and the lakefront, a pool and a lake view weigh heavily on the price. With the free valuation we send you an estimate for your home within 48 hours. Meanwhile, read our <a href=\"/en/guide/how-much-lake-garda-home-earns\" class=\"underline\">guide to what a Lake Garda home earns</a>."
+            },
+            {
+              "q": "What do I need to rent out a home in Malcesine?",
+              "a": "You need the CIN (Italy's national rental code) and a few mandatory notifications (police guest registration, ISTAT, the town hall). If the home is not yet compliant, we take care of it before listing it. Everything is explained in our <a href=\"/en/guide/cin-suap-short-term-rentals-italy\" class=\"underline\">guide to CIN and SUAP</a>."
+            }
+          ]
+        }
       },
       "salo": {
         "intro1": "Salò has one of the most elegant lakefronts on Lake Garda and a town centre that is lively all year: shops, restaurants, events and the nearby Vittoriale attract guests looking for quality and comfort.",

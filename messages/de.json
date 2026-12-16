@@ -700,7 +700,7 @@
           }
         ],
         "local": {
-          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt mit dem alten Hafen, der Burg und der Seepromenade; in Rivoltella, am See Richtung Sirmione, mit kleinem Hafen und Stränden; in San Martino della Battaglia, im Hinterland zwischen den Lugana-Weinbergen; in Centenaro, Montonale und den Hügeln. Unser Büro in Peschiera del Garda ist etwa 20 Minuten entfernt: Für Gäste und bei Unvorhergesehenem sind wir schnell vor Ort.",
+          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt mit dem alten Hafen, der Burg und der Seepromenade; in Rivoltella, am See Richtung Sirmione, mit kleinem Hafen und Stränden; in San Martino della Battaglia, im Hinterland zwischen den Lugana-Weinbergen; in Centenaro, Montonale und den Hügeln. Für Gäste und bei Unvorhergesehenem sind wir schnell vor Ort.",
           "houses": [
             {
               "title": "Wohnungen im Zentrum und nahe dem Bahnhof",
@@ -718,7 +718,7 @@
           "faq": [
             {
               "q": "Verwalten Sie Häuser in der ganzen Gemeinde Desenzano?",
-              "a": "Ja: Altstadt, Seepromenade, Rivoltella, San Martino della Battaglia, Centenaro, Montonale und die Hügel. Unser Büro in Peschiera del Garda ist etwa 20 Minuten entfernt."
+              "a": "Ja: Altstadt, Seepromenade, Rivoltella, San Martino della Battaglia, Centenaro, Montonale und die Hügel."
             },
             {
               "q": "Lohnt sich die Vermietung in Desenzano auch außerhalb des Sommers?",
@@ -726,7 +726,7 @@
             },
             {
               "q": "Wer empfängt die Gäste und kümmert sich um das Haus?",
-              "a": "Unser eigenes Team: Empfang der Gäste, Betreuung rund um die Uhr, Reinigung und Kontrolle des Hauses nach jeder Abreise. Von Peschiera sind wir etwa 20 Minuten entfernt und greifen bei Bedarf schnell ein."
+              "a": "Unser eigenes Team: Empfang der Gäste, Betreuung rund um die Uhr, Reinigung und Kontrolle des Hauses nach jeder Abreise. Wir greifen bei Bedarf schnell ein."
             },
             {
               "q": "Wie viel bringt ein Ferienhaus in Desenzano del Garda?",
@@ -771,7 +771,46 @@
             "title": "Zwischen Bardolino und Punta San Vigilio",
             "body": "Radweg, Strände und Restaurants in der Nähe: ideal für Wochenaufenthalte."
           }
-        ]
+        ],
+        "local": {
+          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt und an der Seepromenade am Golf; an der Punta San Vigilio und der Baia delle Sirene, Richtung Torri; in den Hügeln hinter dem Ort, Richtung Rocca di Garda, zwischen Olivenhainen und Weinbergen. Für Gäste und bei Unvorhergesehenem sind wir schnell vor Ort.",
+          "houses": [
+            {
+              "title": "Wohnungen in der Altstadt und an der Promenade",
+              "body": "Wenige Schritte vom Golf, von den Restaurants und vom Radweg nach Bardolino: Paare und Familien buchen sie für eine Woche, vom Frühjahr bis in den Herbst."
+            },
+            {
+              "title": "Häuser mit Seeblick in den Hügeln",
+              "body": "In den Hügeln Richtung Rocca ist der Blick über den Golf viel wert: Besonders Gäste aus Deutschland und Österreich lieben sie, die Preise sind hoch."
+            },
+            {
+              "title": "Häuser mit Garten und Pool zwischen Olivenbäumen",
+              "body": "Familien und Gruppen suchen Platz, Ruhe und den See in wenigen Minuten: Pool und Parkplatz machen beim Preis einen großen Unterschied."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Verwalten Sie Häuser in der ganzen Gemeinde Garda?",
+              "a": "Ja: Altstadt, Seepromenade, Punta San Vigilio, die Baia delle Sirene und die Hügel Richtung Rocca."
+            },
+            {
+              "q": "Kommen die Gäste in Garda auch aus dem Ausland?",
+              "a": "Ja, viele: Garda gehört zu den meistgesuchten Orten bei Gästen aus Deutschland und Österreich. Deshalb veröffentlichen wir die Inserate in mehreren Sprachen und antworten schnell, auch auf Deutsch und Englisch."
+            },
+            {
+              "q": "Wer empfängt die Gäste und kümmert sich um das Haus?",
+              "a": "Unser eigenes Team: Empfang der Gäste, Betreuung rund um die Uhr, Reinigung und Kontrolle des Hauses nach jeder Abreise. Wir greifen bei Bedarf schnell ein."
+            },
+            {
+              "q": "Wie viel bringt ein Ferienhaus in Garda?",
+              "a": "Das hängt von Lage, Größe und Ausstattung ab: Altstadt und Seepromenade, Pool und Seeblick wirken sich stark auf den Preis aus. Mit der kostenlosen Bewertung schicken wir Ihnen innerhalb von 48 Stunden eine Schätzung für Ihr Haus. Bis dahin finden Sie mehr in unserem <a href=\"/de/ratgeber/was-bringt-ferienhaus-gardasee\" class=\"underline\">Ratgeber, was ein Ferienhaus am Gardasee bringt</a>."
+            },
+            {
+              "q": "Was brauche ich, um ein Haus in Garda zu vermieten?",
+              "a": "Sie brauchen den CIN (den nationalen Identifikationscode) und einige Pflichtmeldungen (Questura, ISTAT, Gemeinde). Ist das Haus noch nicht so weit, kümmern wir uns darum, bevor wir es veröffentlichen. Alles Wichtige steht in unserem <a href=\"/de/ratgeber/cin-suap-ferienvermietung-italien\" class=\"underline\">Ratgeber zu CIN und SUAP</a>."
+            }
+          ]
+        }
       },
       "torri-del-benaco": {
         "intro1": "Torri del Benaco mit der Skaligerburg am Hafen und der Fähre zum Brescianer Ufer ist die Wahl für Gäste, die ein ursprüngliches, ruhiges Städtchen mit dem Monte Baldo im Rücken suchen.",
@@ -788,7 +827,46 @@
             "title": "Seeblick",
             "body": "Häuser mit Terrasse oder Seeblick sind besonders gefragt und erzielen höhere Preise."
           }
-        ]
+        ],
+        "local": {
+          "area": "Wir sind in der ganzen Gemeinde tätig: im Ort mit der Skaligerburg, dem Hafen und der Seepromenade; in Pai, am See Richtung Brenzone, ruhig und mit Stränden; in Albisano, in den Hügeln, mit einer der schönsten Aussichtsterrassen über dem See; in Crero und zwischen den Olivenhainen. Bei kleinen Notfällen arbeiten wir mit Handwerkern unseres Vertrauens vor Ort.",
+          "houses": [
+            {
+              "title": "Wohnungen im Ort und am Hafen",
+              "body": "Burg, Hafen und Restaurants zu Fuß, dazu die Fähre zum Brescianer Ufer: Paare und internationale Gäste buchen sie für eine Woche, vom Frühjahr bis in den Herbst."
+            },
+            {
+              "title": "Häuser mit Seeblick in Albisano",
+              "body": "Vom Hügel sieht man über den See bis zum anderen Ufer: Der Blick ist das, was Gäste am meisten suchen, und trägt die höchsten Preise."
+            },
+            {
+              "title": "Häuser am See in Pai",
+              "body": "Ruhe, Strände und direkter Zugang zum Wasser: Familien und Erholungssuchende lieben sie und bleiben länger."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Verwalten Sie Häuser in der ganzen Gemeinde Torri del Benaco?",
+              "a": "Ja: im Ort, an der Seepromenade, in Pai, Albisano, Crero und in den Hügeln."
+            },
+            {
+              "q": "Welche Gäste kommen nach Torri del Benaco?",
+              "a": "Vor allem Paare und Familien, viele aus Deutschland, Österreich und Nordeuropa, die einen ruhigen Ort mit See und Monte Baldo suchen. Sie bleiben oft eine Woche oder länger, vom Frühjahr bis in den Herbst."
+            },
+            {
+              "q": "Wer empfängt die Gäste und kümmert sich um das Haus?",
+              "a": "Unser eigenes Team: Empfang der Gäste, Betreuung rund um die Uhr, Reinigung und Kontrolle des Hauses nach jeder Abreise. Bei kleinen Notfällen arbeiten wir mit Handwerkern unseres Vertrauens vor Ort."
+            },
+            {
+              "q": "Wie viel bringt ein Ferienhaus in Torri del Benaco?",
+              "a": "Das hängt von Lage, Größe und Ausstattung ab: Altstadt und Seepromenade, Pool und Seeblick wirken sich stark auf den Preis aus. Mit der kostenlosen Bewertung schicken wir Ihnen innerhalb von 48 Stunden eine Schätzung für Ihr Haus. Bis dahin finden Sie mehr in unserem <a href=\"/de/ratgeber/was-bringt-ferienhaus-gardasee\" class=\"underline\">Ratgeber, was ein Ferienhaus am Gardasee bringt</a>."
+            },
+            {
+              "q": "Was brauche ich, um ein Haus in Torri del Benaco zu vermieten?",
+              "a": "Sie brauchen den CIN (den nationalen Identifikationscode) und einige Pflichtmeldungen (Questura, ISTAT, Gemeinde). Ist das Haus noch nicht so weit, kümmern wir uns darum, bevor wir es veröffentlichen. Alles Wichtige steht in unserem <a href=\"/de/ratgeber/cin-suap-ferienvermietung-italien\" class=\"underline\">Ratgeber zu CIN und SUAP</a>."
+            }
+          ]
+        }
       },
       "malcesine": {
         "intro1": "Malcesine verbindet die Skaligerburg am Wasser mit der Seilbahn auf den Monte Baldo: Segeln, Windsurfen, Radfahren und Wandern bringen von Frühling bis Herbst aktive Gäste, viele aus Deutschland, Österreich und den Niederlanden.",
@@ -805,7 +883,46 @@
             "title": "Gäste aus Nordeuropa",
             "body": "Deutsche und niederländische Gäste sind treu und buchen früh."
           }
-        ]
+        ],
+        "local": {
+          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt unter der Skaligerburg und am Hafen; in Cassone, einem kleinen Ort am See im Süden; in Navene und Val di Sogno, mit den ruhigsten Stränden und Buchten; an den Hängen am Fuß des Monte Baldo. Bei kleinen Notfällen arbeiten wir mit Handwerkern unseres Vertrauens vor Ort.",
+          "houses": [
+            {
+              "title": "Wohnungen in der Altstadt",
+              "body": "Burg, Hafen, Seilbahn und Restaurants zu Fuß: Paare und Sportbegeisterte buchen sie für aktive Aufenthalte, von April bis Oktober."
+            },
+            {
+              "title": "Häuser mit Seeblick am Hang",
+              "body": "Am Fuß des Monte Baldo ist der Blick über den See weit und spektakulär: Familien und Gruppen aus Nordeuropa lieben sie, zu den höchsten Preisen."
+            },
+            {
+              "title": "Häuser in Seenähe in Cassone, Navene und Val di Sogno",
+              "body": "Strände, Segeln und Windsurfen wenige Schritte entfernt: Wer zum Sport kommt, braucht Platz für Räder und Ausrüstung und bucht auch im Frühjahr und Herbst."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Verwalten Sie Häuser in der ganzen Gemeinde Malcesine?",
+              "a": "Ja: Altstadt, Seepromenade, Cassone, Navene, Val di Sogno und die Hänge. Vor Ort arbeiten wir mit Handwerkern unseres Vertrauens."
+            },
+            {
+              "q": "Ist die Saison in Malcesine länger?",
+              "a": "Ja. Segeln, Windsurfen, Radfahren und Wandern am Monte Baldo bringen schon im Frühjahr und bis in den Herbst aktive Gäste, viele aus Deutschland, Österreich und den Niederlanden. Mit täglich angepassten Preisen nutzen wir auch diese Monate."
+            },
+            {
+              "q": "Wer empfängt die Gäste und kümmert sich um das Haus?",
+              "a": "Unser eigenes Team: Empfang der Gäste, Betreuung rund um die Uhr, Reinigung und Kontrolle des Hauses nach jeder Abreise. Bei kleinen Notfällen arbeiten wir mit Handwerkern unseres Vertrauens vor Ort."
+            },
+            {
+              "q": "Wie viel bringt ein Ferienhaus in Malcesine?",
+              "a": "Das hängt von Lage, Größe und Ausstattung ab: Altstadt und Seepromenade, Pool und Seeblick wirken sich stark auf den Preis aus. Mit der kostenlosen Bewertung schicken wir Ihnen innerhalb von 48 Stunden eine Schätzung für Ihr Haus. Bis dahin finden Sie mehr in unserem <a href=\"/de/ratgeber/was-bringt-ferienhaus-gardasee\" class=\"underline\">Ratgeber, was ein Ferienhaus am Gardasee bringt</a>."
+            },
+            {
+              "q": "Was brauche ich, um ein Haus in Malcesine zu vermieten?",
+              "a": "Sie brauchen den CIN (den nationalen Identifikationscode) und einige Pflichtmeldungen (Questura, ISTAT, Gemeinde). Ist das Haus noch nicht so weit, kümmern wir uns darum, bevor wir es veröffentlichen. Alles Wichtige steht in unserem <a href=\"/de/ratgeber/cin-suap-ferienvermietung-italien\" class=\"underline\">Ratgeber zu CIN und SUAP</a>."
+            }
+          ]
+        }
       },
       "salo": {
         "intro1": "Salò hat eine der elegantesten Promenaden am Gardasee und ein Zentrum, das das ganze Jahr lebt: Geschäfte, Restaurants, Veranstaltungen und das nahe Vittoriale ziehen Gäste an, die Qualität und Komfort suchen.",
