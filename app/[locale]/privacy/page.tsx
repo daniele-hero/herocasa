@@ -15,11 +15,11 @@ const COPY = (locale: string): Copy =>
       eyebrow: 'Informativa privacy · art. 13 GDPR',
       title: <>Come trattiamo {gold('i vostri dati.')}</>,
       lede: 'In poche parole: raccogliamo solo ciò che serve a ricontattarvi, non lo vendiamo, potete chiedercelo indietro o farlo cancellare quando volete.',
-      updated: '26 novembre 2026',
+      updated: '16 dicembre 2026',
       body: (
         <>
           <h2>1. Titolare del trattamento</h2>
-          <p>Il titolare del trattamento dei dati personali raccolti tramite questo sito è <strong>Herocasa</strong> — P.IVA 02668020205. Per qualsiasi comunicazione: {mail}.</p>
+          <p>Il titolare del trattamento dei dati personali raccolti tramite questo sito è <strong>DSM GROUP SRL</strong>, società titolare del marchio Herocasa, con sede legale a Castelnuovo del Garda (VR) — P.IVA 05244200233. Per qualsiasi comunicazione: {mail}.</p>
 
           <h2>2. Dati che raccogliamo</h2>
           <p>Tramite i moduli del sito raccogliamo solo i dati necessari a ricontattarvi e a valutare il vostro immobile:</p>
@@ -78,11 +78,11 @@ const COPY = (locale: string): Copy =>
       eyebrow: 'Privacy notice · Art. 13 GDPR',
       title: <>How we handle {gold('your data.')}</>,
       lede: 'In short: we only collect what we need to get back to you, we never sell it, and you can ask for a copy or have it deleted whenever you like.',
-      updated: '26 November 2026',
+      updated: '16 December 2026',
       body: (
         <>
           <h2>1. Data controller</h2>
-          <p>The controller of the personal data collected through this website is <strong>Herocasa</strong> — VAT no. IT02668020205. For any request: {mail}.</p>
+          <p>The controller of the personal data collected through this website is <strong>DSM GROUP SRL</strong>, the company that owns the Herocasa brand, registered office in Castelnuovo del Garda (VR), Italy — VAT no. IT05244200233. For any request: {mail}.</p>
 
           <h2>2. Data we collect</h2>
           <p>Through the forms on this website we only collect what we need to contact you and assess your property:</p>
@@ -141,11 +141,11 @@ const COPY = (locale: string): Copy =>
       eyebrow: 'Datenschutzerklärung · Art. 13 DSGVO',
       title: <>Wie wir mit {gold('Ihren Daten umgehen.')}</>,
       lede: 'Kurz gesagt: Wir erheben nur, was wir brauchen, um Sie zu kontaktieren, wir verkaufen nichts, und Sie können Ihre Daten jederzeit einsehen oder löschen lassen.',
-      updated: '26. November 2026',
+      updated: '16. Dezember 2026',
       body: (
         <>
           <h2>1. Verantwortlicher</h2>
-          <p>Verantwortlich für die über diese Website erhobenen personenbezogenen Daten ist <strong>Herocasa</strong> — USt-IdNr. IT02668020205. Für alle Anliegen: {mail}.</p>
+          <p>Verantwortlich für die über diese Website erhobenen personenbezogenen Daten ist die <strong>DSM GROUP SRL</strong>, Inhaberin der Marke Herocasa, mit Sitz in Castelnuovo del Garda (VR), Italien — USt-IdNr. IT05244200233. Für alle Anliegen: {mail}.</p>
 
           <h2>2. Welche Daten wir erheben</h2>
           <p>Über die Formulare dieser Website erheben wir nur die Daten, die wir benötigen, um Sie zu kontaktieren und Ihre Immobilie zu bewerten:</p>

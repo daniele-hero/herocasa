@@ -186,7 +186,7 @@ function layout(l: EmailLocale, preheader: string, body: string, stopHref?: stri
   <tr><td style="padding:18px 36px 26px">
     ${small(c.footer)}
     ${stopHref ? small(link(stopHref, c.stop)) : ''}
-    ${small('Herocasa · P.IVA 02668020205')}
+    ${small('Herocasa · P.IVA 05244200233')}
   </td></tr>
 </table>
 </td></tr></table>

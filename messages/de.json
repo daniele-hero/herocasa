@@ -398,10 +398,11 @@
     "servicesTitle": "Leistungen",
     "infoTitle": "Info",
     "contactTitle": "Kontakt",
-    "legal": "© 2026 Herocasa — USt-ID 02668020205",
+    "legal": "© 2026 Herocasa ist eine Marke eines Unternehmens der Gruppe · USt-IdNr. IT05244200233",
     "privacy": "Datenschutz",
     "cookies": "Cookies",
-    "terms": "AGB"
+    "terms": "AGB",
+    "company": "Firmendaten"
   },
   "cookieBanner": {
     "title": "Cookies & Datenschutz",

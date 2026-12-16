@@ -26,7 +26,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...COMUNE_SLUGS.map((s): Page => ({ path: (l) => comunePath(l, s), locales: all, changeFrequency: 'monthly', priority: 0.8 })),
     // Draft guides stay out of the sitemap until published (lib/guide-links.ts).
     ...PUBLISHED_GUIDES.map((g): Page => ({ path: (l) => guidePath(l as Locale, g), locales: all, changeFrequency: 'monthly', priority: 0.7 })),
-    ...['privacy', 'cookie', 'termini'].map((p): Page => ({ path: (l) => `/${l}/${p}`, locales: all, changeFrequency: 'yearly', priority: 0.3 })),
   ];
 
   const now = new Date();

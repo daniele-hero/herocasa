@@ -119,7 +119,7 @@ export default async function LocaleLayout({
       'Property management e gestione affitti brevi per proprietari di seconde case sul Lago di Garda. Gestione completa: burocrazia (CIN, SUAP), ospiti, pulizie, prezzi, rendiconti trasparenti.',
     email: 'info@herocasa.it',
     telephone: '+39 366 369 5252',
-    vatID: '02668020205',
+    vatID: '05244200233',
     priceRange: '€€€',
     // The provinces around the lake, then every comune with a landing page.
     areaServed: [

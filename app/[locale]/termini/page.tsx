@@ -15,11 +15,11 @@ const COPY = (locale: string): Copy =>
       eyebrow: "Termini e condizioni d'uso",
       title: <>Le {gold('regole del gioco.')}</>,
       lede: "Le condizioni che disciplinano l'uso di questo sito. Sono qui per chiarezza, non per formalismo.",
-      updated: '21 ottobre 2026',
+      updated: '16 dicembre 2026',
       body: (
         <>
           <h2>1. Titolare del sito</h2>
-          <p>Questo sito è gestito da <strong>Herocasa</strong> — P.IVA 02668020205 (di seguito &quot;Herocasa&quot;). Per qualsiasi comunicazione: {mail}.</p>
+          <p>Questo sito è gestito da <strong>DSM GROUP SRL</strong>, società titolare del marchio Herocasa, con sede legale a Castelnuovo del Garda (VR) — P.IVA 05244200233 (di seguito &quot;Herocasa&quot;). Per qualsiasi comunicazione: {mail}.</p>
           <h2>2. Oggetto</h2>
           <p>Le presenti condizioni disciplinano l&apos;uso del sito herocasa.it, che presenta i servizi di gestione di affitti brevi offerti da Herocasa ai proprietari di seconde case sul Lago di Garda.</p>
           <p>Il sito non è un servizio di prenotazione turistica. I servizi di gestione, i corrispettivi e le condizioni contrattuali sono disciplinati da accordi scritti tra Herocasa e ciascun proprietario.</p>
@@ -41,11 +41,11 @@ const COPY = (locale: string): Copy =>
       eyebrow: 'Terms of use',
       title: <>The {gold('ground rules.')}</>,
       lede: 'The terms that govern the use of this website. They are here for clarity, not formality.',
-      updated: '21 October 2026',
+      updated: '16 December 2026',
       body: (
         <>
           <h2>1. Website owner</h2>
-          <p>This website is run by <strong>Herocasa</strong> — VAT no. IT02668020205 (&quot;Herocasa&quot;). For any request: {mail}.</p>
+          <p>This website is run by <strong>DSM GROUP SRL</strong>, the company that owns the Herocasa brand, registered office in Castelnuovo del Garda (VR), Italy — VAT no. IT05244200233 (&quot;Herocasa&quot;). For any request: {mail}.</p>
           <h2>2. Purpose</h2>
           <p>These terms govern the use of herocasa.it, which presents the short-term rental management services Herocasa offers to owners of second homes on Lake Garda.</p>
           <p>The website is not a holiday booking service. Management services, fees and contract terms are governed by written agreements between Herocasa and each owner.</p>
@@ -67,11 +67,11 @@ const COPY = (locale: string): Copy =>
       eyebrow: 'Nutzungsbedingungen',
       title: <>Die {gold('Spielregeln.')}</>,
       lede: 'Die Bedingungen für die Nutzung dieser Website. Sie dienen der Klarheit, nicht der Förmlichkeit.',
-      updated: '21. Oktober 2026',
+      updated: '16. Dezember 2026',
       body: (
         <>
           <h2>1. Betreiber der Website</h2>
-          <p>Diese Website wird von <strong>Herocasa</strong> betrieben — USt-IdNr. IT02668020205 („Herocasa“). Für alle Anliegen: {mail}.</p>
+          <p>Diese Website wird von der <strong>DSM GROUP SRL</strong> betrieben, Inhaberin der Marke Herocasa, mit Sitz in Castelnuovo del Garda (VR), Italien — USt-IdNr. IT05244200233 („Herocasa“). Für alle Anliegen: {mail}.</p>
           <h2>2. Gegenstand</h2>
           <p>Diese Bedingungen regeln die Nutzung von herocasa.it. Die Website stellt die Dienstleistungen zur Verwaltung von Ferienvermietungen vor, die Herocasa Eigentümern von Zweitwohnsitzen am Gardasee anbietet.</p>
           <p>Die Website ist kein Buchungsportal für Urlauber. Verwaltungsleistungen, Vergütung und Vertragsbedingungen werden in schriftlichen Vereinbarungen zwischen Herocasa und dem jeweiligen Eigentümer geregelt.</p>

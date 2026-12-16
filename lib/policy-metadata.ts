@@ -7,8 +7,10 @@ const LOCALE_OG: Record<string, string> = { it: 'it_IT', en: 'en_US', de: 'de_DE
 /**
  * Own title, description and canonical for /[locale]/{privacy,cookie,termini}.
  * Without it they inherit the home page's, and Google files them as duplicates of the home.
+ * Noindex: these pages name the company behind the brand, and the owner wants a search for the
+ * company name not to lead to Herocasa. Visitors still reach them from the footer.
  */
-export function policyMetadata(locale: string, slug: 'privacy' | 'cookie' | 'termini', eyebrow: string, description: string): Metadata {
+export function policyMetadata(locale: string, slug: 'privacy' | 'cookie' | 'termini' | 'dati-societari', eyebrow: string, description: string): Metadata {
   const languages: Record<string, string> = {};
   for (const l of routing.locales) languages[l] = `${SITE_URL}/${l}/${slug}`;
   languages['x-default'] = `${SITE_URL}/${routing.defaultLocale}/${slug}`;
@@ -19,6 +21,7 @@ export function policyMetadata(locale: string, slug: 'privacy' | 'cookie' | 'ter
   return {
     title,
     description,
+    robots: { index: false, follow: true },
     alternates: { canonical: url, languages },
     openGraph: {
       type: 'website',
