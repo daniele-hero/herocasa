@@ -158,13 +158,13 @@
         "name": "Villa in Soiano del Lago",
         "meta": "5 Zimmer · Pool · Großer Garten",
         "metric": "+34%",
-        "metricLabel": "Rendite ggü. 2024"
+        "metricLabel": "Rendite ggü. 2025"
       },
       {
         "name": "Wohnung in Sirmione",
         "meta": "Drei-Zimmer-Wohnung · Altstadt",
         "metric": "92%",
-        "metricLabel": "Auslastung 2025"
+        "metricLabel": "Auslastung 2026"
       },
       {
         "name": "Haus in Bardolino",
@@ -176,7 +176,7 @@
         "name": "Villa in Lazise",
         "meta": "6 Zimmer · Whirlpool · Privatgarten",
         "metric": "€62k",
-        "metricLabel": "Netto-Erträge 2025"
+        "metricLabel": "Netto-Erträge 2026"
       }
     ]
   },

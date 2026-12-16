@@ -158,13 +158,13 @@
         "name": "Villa in Soiano del Lago",
         "meta": "5 bedrooms · Pool · Large garden",
         "metric": "+34%",
-        "metricLabel": "yield vs 2024"
+        "metricLabel": "yield vs 2025"
       },
       {
         "name": "Apartment in Sirmione",
         "meta": "Three-room · Old town",
         "metric": "92%",
-        "metricLabel": "occupancy 2025"
+        "metricLabel": "occupancy 2026"
       },
       {
         "name": "Home in Bardolino",
@@ -176,7 +176,7 @@
         "name": "Villa in Lazise",
         "meta": "6 bedrooms · Hot tub · Private garden",
         "metric": "€62k",
-        "metricLabel": "net income 2025"
+        "metricLabel": "net income 2026"
       }
     ]
   },

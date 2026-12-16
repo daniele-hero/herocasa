@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { motion, useInView, useMotionValue, useTransform, animate } from 'motion/react';
-import { useEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import Reveal from './Reveal';
 
 function AnimatedNumber({ value }: { value: string }) {
@@ -14,7 +14,8 @@ function AnimatedNumber({ value }: { value: string }) {
   const thousands = /^\d{1,3}([.,]\d{3})+$/.test(num) ? num.match(/[.,]/)![0] : null;
   const clean = thousands ? parseInt(num.replace(/[.,]/g, ''), 10) : parseFloat(num.replace(',', '.'));
   const isFloat = !Number.isInteger(clean);
-  const mv = useMotionValue(0);
+  // Start at the real value so the static HTML (read by Google and AI crawlers) shows the true number.
+  const mv = useMotionValue(clean);
   const display = useTransform(mv, (v) => {
     if (isFloat) return v.toFixed(1);
     const n = Math.round(v).toString();
@@ -22,9 +23,18 @@ function AnimatedNumber({ value }: { value: string }) {
   });
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: '-10% 0px' });
+  const skip = useRef(false);
+
+  // After hydration, reset to 0 so visitors see it count up when it comes into view.
+  // Exception: page restored mid-scroll with the counter already on screen — keep the final number, no flicker.
+  useLayoutEffect(() => {
+    const r = ref.current?.getBoundingClientRect();
+    if (window.scrollY > 0 && r && r.top < window.innerHeight && r.bottom > 0) skip.current = true;
+    else mv.set(0);
+  }, [mv]);
 
   useEffect(() => {
-    if (inView) {
+    if (inView && !skip.current) {
       const controls = animate(mv, clean, { duration: 1.4, ease: [0, 0, 0.2, 1] });
       return controls.stop;
     }

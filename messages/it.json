@@ -158,13 +158,13 @@
         "name": "Villa a Soiano del Lago",
         "meta": "5 camere · Piscina · Grande giardino",
         "metric": "+34%",
-        "metricLabel": "rendimento vs 2024"
+        "metricLabel": "rendimento vs 2025"
       },
       {
         "name": "Appartamento a Sirmione",
         "meta": "Trilocale · Centro storico",
         "metric": "92%",
-        "metricLabel": "occupazione 2025"
+        "metricLabel": "occupazione 2026"
       },
       {
         "name": "Casa a Bardolino",
@@ -176,7 +176,7 @@
         "name": "Villa a Lazise",
         "meta": "6 camere · Idromassaggio · Giardino privato",
         "metric": "€62k",
-        "metricLabel": "ricavi netti 2025"
+        "metricLabel": "ricavi netti 2026"
       }
     ]
   },
@@ -380,7 +380,7 @@
     "hours": "Lun-Ven 8:00-19:00\nSab 9:00-18:00",
     "callCta": {
       "eyebrow": "Chiamata conoscitiva",
-      "title": "Trenta minuti per capire se possiamo aiutarvi.",
+      "title": "Trenta minuti per capire se possiamo aiutarti.",
       "body": "Prima ancora del sopralluogo, ti proponiamo una chiamata di trenta minuti per capire il tuo immobile, i tuoi obiettivi e se Herocasa è il partner giusto. Se non lo siamo, te lo diciamo.",
       "bullets": [
         "Nessun costo, nessun impegno",
