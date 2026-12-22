@@ -21,9 +21,9 @@
     "primaryCta": "Kostenlose Bewertung anfordern",
     "secondaryCta": "Wie es funktioniert",
     "trust": "Keine Aktivierungsgebühr · Keine Bindung · Antwort innerhalb von 48 Stunden",
-    "statLabel": "Durchschnittsrendite 2026",
+    "statLabel": "Ertragsplus 2026",
     "statValue": "+24%",
-    "statMeta": "bei Portfolios, die zu unserer Verwaltung wechselten, gegenüber Eigenverwaltung im Vorjahr.",
+    "statMeta": "im Durchschnitt bei Häusern, die zu unserer Verwaltung gewechselt sind, gegenüber der Eigenverwaltung im Vorjahr.",
     "closeForm": "Schließen"
   },
   "trustBar": [
@@ -47,24 +47,24 @@
   "manifesto": {
     "eyebrow": "Über uns",
     "paragraphOne": "Herocasa entstand am Gardasee aus der direkten Erfahrung von Menschen, die einen Zweitwohnsitz besitzen und wissen, wie komplex es ist, ihn in eine Einnahmequelle zu verwandeln, <em>ohne die eigene Zeit aufzugeben</em>.",
-    "paragraphTwo": "Wir sind kein Portal, kein OTA. Wir sind ein lokales Team, das ans Telefon geht, Ihre Gäste persönlich empfängt und in jeder Gemeinde am See den Handwerker des Vertrauens kennt — und Ihnen das Haus so zurückgibt, wie Sie es uns anvertraut haben.",
+    "paragraphTwo": "Wir sind weder ein Portal noch eine Buchungsplattform. Wir sind ein lokales Team, das ans Telefon geht, Ihre Gäste empfängt und in jeder Gemeinde am See den richtigen Handwerker kennt — und Ihnen das Haus so zurückgibt, wie Sie es uns anvertraut haben.",
     "signature": "Team Herocasa · Gardasee"
   },
   "services": {
     "eyebrow": "Leistungen für Eigentümer",
-    "titleOne": "Alles was Sie brauchen,",
-    "titleTwo": "nichts worum Sie sich kümmern müssen.",
-    "intro": "Sechs Arbeitsbereiche, ein Ansprechpartner. Die Verwaltung Ihres Hauses ist eine Leistung, nicht eine Serie von Angeboten.",
+    "titleOne": "Alles, was Sie brauchen,",
+    "titleTwo": "nichts, worum Sie sich kümmern müssen.",
+    "intro": "Sechs Aufgabenbereiche, ein Ansprechpartner. Die Verwaltung Ihres Hauses ist eine einzige Dienstleistung, keine Reihe von Einzelangeboten.",
     "list": [
       {
-        "title": "Vollständige Bürokratie-Verwaltung",
+        "title": "Alle Formalitäten aus einer Hand",
         "body": "CIN-Registrierung, SUAP-Meldungen, Meldung an die Questura, ISTAT, Kurtaxe, Cedolare Secca. Alles rechtskonform, ohne dass Sie sich je wieder darum kümmern müssen.",
         "link": "Was wir übernehmen"
       },
       {
-        "title": "Dynamisches Multi-Channel-Pricing",
+        "title": "Dynamische Preise auf allen Kanälen",
         "body": "Airbnb, Booking, VRBO, Direktkanal. Preise täglich angepasst nach Saison, Events und lokaler Nachfrage — für maximale Netto-Rendite.",
-        "link": "So funktioniert es"
+        "link": "So entstehen die Preise"
       },
       {
         "title": "Persönlicher 24/7 Check-in",
@@ -73,17 +73,17 @@
       },
       {
         "title": "Professionelle Reinigung & Wäsche",
-        "body": "Intern geschultes Reinigungsteam, gemietete Leinenwäsche, Qualitätskontrolle nach jedem Check-out. Das Haus ist immer bereit.",
+        "body": "Intern geschultes Reinigungsteam, Mietwäsche, Qualitätskontrolle nach jedem Check-out. Das Haus ist immer bereit wie beim ersten Mal.",
         "link": "Reinigungsstandards"
       },
       {
         "title": "Instandhaltung & kleine Reparaturen",
-        "body": "Netzwerk vertrauter Handwerker in jeder Gemeinde am See. Koordination, transparente Angebote, Genehmigung oberhalb Schwelle.",
+        "body": "Ein Netzwerk bewährter Handwerker in jeder Gemeinde am See. Koordination, transparente Angebote und größte Sorgfalt.",
         "link": "Handwerker-Netzwerk"
       },
       {
         "title": "Transparente Monatsberichte",
-        "body": "Eigentümer-Dashboard mit Auslastung, Bruttoumsatz, Kosten, Netto. Herunterladbarer Kontoauszug monatlich. Ehrliches Reporting.",
+        "body": "Eigentümer-Dashboard mit Auslastung, Bruttoeinnahmen, Kosten und Nettobetrag. Jeden Monat eine Abrechnung zum Herunterladen. Ehrliche Zahlen zu Ihrem Haus.",
         "link": "Beispiel ansehen"
       }
     ]
@@ -105,14 +105,14 @@
         "duration": "Dauer: 1 Woche"
       },
       {
-        "title": "Onboarding & Veröffentlichung",
-        "body": "Transparenter Vertrag, professionelle Fotos, Einrichtung, Kanaleröffnung. Nichts zu tun auf Ihrer Seite.",
+        "title": "Vorbereitung & Veröffentlichung",
+        "body": "Transparenter Vertrag, professionelle Fotos, Einrichtung, Start auf den Portalen. Sie müssen nichts tun.",
         "duration": "Dauer: 2-3 Wochen"
       },
       {
-        "title": "Verwaltung & Reporting",
-        "body": "Ab hier: Ruhe. Jeden Monat kommen Bericht und Überweisung. Sie kehren in Ihr Haus zurück, wann immer Sie wollen.",
-        "duration": "Laufend, immer."
+        "title": "Verwaltung & Abrechnung",
+        "body": "Ab jetzt können Sie sich entspannen. Jeden Monat kommen Abrechnung und Überweisung. Sie kehren in Ihr Haus zurück, wann immer Sie wollen.",
+        "duration": "Fortlaufend."
       }
     ]
   },
@@ -156,7 +156,7 @@
     "list": [
       {
         "name": "Villa in Soiano del Lago",
-        "meta": "5 Zimmer · Pool · Großer Garten",
+        "meta": "5 Schlafzimmer · Pool · Großer Garten",
         "metric": "+34%",
         "metricLabel": "Rendite ggü. 2025"
       },
@@ -168,13 +168,13 @@
       },
       {
         "name": "Haus in Bardolino",
-        "meta": "4 Zimmer · Dampfbad · Pool",
+        "meta": "4 Schlafzimmer · Dampfbad · Pool",
         "metric": "4.9/5",
         "metricLabel": "Gäste-Bewertung"
       },
       {
         "name": "Villa in Lazise",
-        "meta": "6 Zimmer · Whirlpool · Privatgarten",
+        "meta": "6 Schlafzimmer · Whirlpool · Privatgarten",
         "metric": "€62k",
         "metricLabel": "Netto-Erträge 2026"
       }
@@ -228,7 +228,7 @@
     "eyebrow": "Kostenlose Bewertung",
     "titleOne": "Was könnte Ihr Haus",
     "titleTwo": "am Gardasee erwirtschaften?",
-    "intro": "Füllen Sie das Formular aus: Wir analysieren Gemeinde, Typ, Potenzial — und senden Ihnen eine begründete Schätzung innerhalb von 48 Stunden. Keine Bindung, kein Kaltakquise-Anruf.",
+    "intro": "Füllen Sie das Formular aus: Wir prüfen Gemeinde, Immobilientyp und Potenzial und senden Ihnen innerhalb von 48 Stunden eine begründete Schätzung — unverbindlich.",
     "form": {
       "name": "Vor- und Nachname",
       "email": "E-Mail",
@@ -241,8 +241,8 @@
         "Villa",
         "Wohnung",
         "Einfamilienhaus",
-        "Ein-Zimmer-Wohnung",
-        "Studio"
+        "Zwei-Zimmer-Wohnung",
+        "Ein-Zimmer-Wohnung"
       ],
       "rooms": "Schlafzimmer",
       "roomsOptions": [
@@ -300,7 +300,7 @@
       }
     },
     "result": {
-      "label": "Orientierende Schätzung · Erste Analyse",
+      "label": "Unverbindliche Schätzung · Erste Analyse",
       "suffix": "/Jahr",
       "explanation": "Geschätztes Potenzial an jährlichen Netto-Erträgen für eine Immobilie mit diesen Merkmalen in der angegebenen Gemeinde. Ein Richtwert: Im Gespräch erklären wir Ihnen, wovon er abhängt und was Ihr Haus tatsächlich erwirtschaften kann.",
       "confirmation": "Wir haben Ihre Anfrage erhalten. Wir kontaktieren Sie innerhalb von 48 Stunden mit der Bewertung für Ihre Immobilie in {comune}.",
@@ -332,59 +332,59 @@
   },
   "faq": {
     "eyebrow": "Häufige Fragen",
-    "titleOne": "Was sich lohnt,",
-    "titleTwo": "sofort zu klären.",
+    "titleOne": "Was Sie",
+    "titleTwo": "gleich wissen sollten.",
     "list": [
       {
         "q": "Wie viel werde ich mit Herocasa verdienen?",
-        "a": "Es hängt von Gemeinde, Typ, Saison und Zustand der Immobilie ab. Im Durchschnitt sehen Eigentümer, die von selbstverwalteten Portalen zu uns wechseln, <em>eine Steigerung der Netto-Rendite um 20-35% im ersten Jahr</em>. Die kostenlose Bewertung liefert eine begründete Schätzung basierend auf Ihren realen Eckdaten."
+        "a": "Das hängt von Gemeinde, Immobilientyp, Saison und Zustand der Immobilie ab. Im Durchschnitt erzielen Eigentümer, die uns ein bisher selbst vermietetes Haus anvertrauen, <em>im ersten Jahr einen um 20-35 % höheren Nettoertrag</em>. Die kostenlose Bewertung gibt Ihnen eine begründete Schätzung für Ihre konkrete Situation."
       },
       {
         "q": "Wie hoch sind Ihre Gebühren?",
-        "a": "Wir berechnen einen Prozentsatz des Bruttoumsatzes, ohne Aktivierungskosten, ohne Monatsabonnement, ohne versteckte Gebühren. Der genaue Prozentsatz hängt von der gewählten Servicestufe (Smart oder Premium) ab und wird im Angebot vor der Unterzeichnung mitgeteilt."
+        "a": "Wir berechnen einen Prozentsatz der Bruttoeinnahmen, ohne Einrichtungskosten, ohne Monatsgebühr, ohne versteckte Kosten. Der genaue Prozentsatz hängt vom gewählten Service (Smart oder Premium) ab; wir nennen ihn im Angebot, vor der Unterschrift."
       },
       {
         "q": "Wer kümmert sich um die Bürokratie?",
         "a": "Wir. Vollständig. CIN-Registrierung, SUAP-Meldungen, tägliche Meldungen an die Questura, ISTAT-Meldungen, Zahlung der Kurtaxe an die Gemeinde. Sie erhalten eine Zusammenfassung. Falls Sie eine MwSt.-Nummer haben, koordinieren wir mit Ihrem Steuerberater."
       },
       {
-        "q": "Kann ich mein Haus nutzen wann ich will?",
-        "a": "Immer. Es ist Ihr Haus. Melden Sie einfach die Eigennutzungs-Daten in unserem Kalender (per E-Mail oder Dashboard) und wir blockieren sie. Wir empfehlen einige Wochen Vorlauf, um keine bestätigten Buchungen zu stornieren, aber es ist keine Pflicht."
+        "q": "Kann ich mein Haus nutzen, wann ich will?",
+        "a": "Immer. Es ist Ihr Haus. Teilen Sie uns einfach die Termine Ihrer Eigennutzung mit (per E-Mail oder Dashboard), und wir sperren sie im Kalender. Wir empfehlen einige Wochen Vorlauf, damit keine bestätigten Buchungen verloren gehen, Pflicht ist das aber nicht."
       },
       {
-        "q": "Was passiert wenn ein Gast etwas beschädigt?",
-        "a": "Wir prüfen die Immobilie nach jedem Check-out. Kleine Schäden werden aus der Kaution ersetzt. Größere Schäden aktivieren die Airbnb-AirCover-Versicherung oder unsere Zusatzpolice für Direktbuchungen. In jedem Fall <em>erhalten Sie das Haus im Zustand zurück, in dem Sie es anvertraut haben</em>, oder eine entsprechende Rückerstattung."
+        "q": "Was passiert, wenn ein Gast etwas beschädigt?",
+        "a": "Wir prüfen die Immobilie nach jedem Check-out. Kleine Schäden decken wir aus der Kaution. Bei größeren Schäden greift der Versicherungsschutz der Buchungsportale. In jedem Fall <em>erhalten Sie das Haus in dem Zustand zurück, in dem Sie es uns anvertraut haben</em>."
       },
       {
         "q": "Auf welchen Portalen veröffentlichen Sie?",
         "a": "Airbnb, Booking.com, VRBO, Expedia und den Direktkanal auf der Herocasa-Seite. Der Kalender ist in Echtzeit synchronisiert, um Doppelbuchungen zu vermeiden. Die Multi-Channel-Verteilung ist der Schlüssel zur maximalen Auslastung ohne Preissenkung."
       },
       {
-        "q": "Wer bezahlt Nebenkosten und Instandhaltung?",
-        "a": "Die Nebenkosten bleiben auf den Eigentümer laufen und werden im Monatsbericht nach tatsächlichem Verbrauch abgerechnet. Die laufende Instandhaltung (kleine Eingriffe unter einer vereinbarten Schwelle) wird von uns vorgestreckt und im Bericht ausgewiesen. Eingriffe über der Schwelle werden immer im Voraus autorisiert."
+        "q": "Wer bezahlt Nebenkosten und laufende Instandhaltung?",
+        "a": "Die Verträge für Strom, Wasser und Gas laufen weiter auf den Namen des Eigentümers, der auch die Kosten trägt. Wir kümmern uns um die Betreuung vor Ort und die kleine laufende Instandhaltung und weisen sie jeden Monat in der Abrechnung aus. Bei Arbeiten über dem vereinbarten Betrag holen wir immer vorher Ihre Zustimmung ein."
       },
       {
         "q": "Wie funktioniert der Monatsbericht?",
-        "a": "Jeden Monat, bis zum 10., erhalten Sie per E-Mail einen PDF-Bericht mit: Buchungen des Vormonats, Auslastungsquote, Bruttoumsatz pro Kanal, Kosten (Reinigung, Wäsche, Portalprovisionen, Kurtaxe), Netto-Überweisung auf Ihr Konto. Die Überweisung kommt gleichzeitig. Volle Transparenz."
+        "a": "Jeden Monat erhalten Sie bis zum 10. per E-Mail eine Abrechnung als PDF mit: Buchungen des Vormonats, Auslastung, Bruttoeinnahmen pro Kanal, Kosten (Reinigung, Wäsche, Portalprovisionen, Kurtaxe) und dem Nettobetrag, den wir Ihnen überweisen. Die Überweisung erfolgt gleichzeitig. Volle Transparenz."
       }
     ]
   },
   "contact": {
     "eyebrow": "Kontakt",
-    "titleOne": "Reden wir",
-    "titleTwo": "in Ruhe.",
-    "body": "Wenn Sie den direkten Kontakt ohne Formular bevorzugen: Wir sind auf klassischen Wegen erreichbar. Wir antworten innerhalb eines Werktages.",
+    "titleOne": "Sprechen wir",
+    "titleTwo": "in Ruhe darüber.",
+    "body": "Wenn Sie lieber direkt mit uns sprechen, ohne ein Formular auszufüllen, erreichen Sie uns hier. Wir antworten innerhalb von 2-4 Stunden.",
     "emailLabel": "Schreiben Sie uns",
     "phoneLabel": "Rufen Sie uns an",
     "hoursLabel": "Öffnungszeiten",
     "hours": "Mo-Fr 8:00-19:00\nSa 9:00-18:00",
     "callCta": {
       "eyebrow": "Kennenlerngespräch",
-      "title": "Dreißig Minuten, um zu sehen ob wir zusammenpassen.",
-      "body": "Noch vor der Besichtigung schlagen wir ein dreißigminütiges Gespräch vor, um Ihr Objekt, Ihre Ziele zu verstehen und zu prüfen, ob Herocasa der richtige Partner ist. Wenn nicht, sagen wir es.",
+      "title": "Dreißig Minuten, um zu sehen, ob wir Ihnen helfen können.",
+      "body": "Noch vor der Besichtigung schlagen wir Ihnen ein dreißigminütiges Gespräch vor: Wir lernen Ihre Immobilie und Ihre Ziele kennen und klären, ob Herocasa der richtige Partner für Sie ist. Wenn nicht, sagen wir es Ihnen.",
       "bullets": [
         "Keine Kosten, keine Verpflichtung",
-        "Geführt von einem Senior, nicht einem Vertriebler",
+        "Sie sprechen mit einem erfahrenen Verantwortlichen, nicht mit einem Verkäufer",
         "Termine in den nächsten fünf Tagen verfügbar"
       ],
       "cta": "Gespräch buchen",
@@ -773,15 +773,15 @@
           }
         ],
         "local": {
-          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt und an der Seepromenade am Golf; an der Punta San Vigilio und der Baia delle Sirene, Richtung Torri; in den Hügeln hinter dem Ort, Richtung Rocca di Garda, zwischen Olivenhainen und Weinbergen. Für Gäste und bei Unvorhergesehenem sind wir schnell vor Ort.",
+          "area": "Wir sind in der ganzen Gemeinde tätig: in der Altstadt und an der Seepromenade an der Bucht; an der Punta San Vigilio und der Baia delle Sirene, Richtung Torri; in den Hügeln hinter dem Ort, Richtung Rocca di Garda, zwischen Olivenhainen und Weinbergen. Für Gäste und bei Unvorhergesehenem sind wir schnell vor Ort.",
           "houses": [
             {
               "title": "Wohnungen in der Altstadt und an der Promenade",
-              "body": "Wenige Schritte vom Golf, von den Restaurants und vom Radweg nach Bardolino: Paare und Familien buchen sie für eine Woche, vom Frühjahr bis in den Herbst."
+              "body": "Wenige Schritte von der Bucht, von den Restaurants und vom Radweg nach Bardolino: Paare und Familien buchen sie für eine Woche, vom Frühjahr bis in den Herbst."
             },
             {
               "title": "Häuser mit Seeblick in den Hügeln",
-              "body": "In den Hügeln Richtung Rocca ist der Blick über den Golf viel wert: Besonders Gäste aus Deutschland und Österreich lieben sie, die Preise sind hoch."
+              "body": "In den Hügeln Richtung Rocca ist der Blick über die Bucht viel wert: Besonders Gäste aus Deutschland und Österreich lieben sie, die Preise sind hoch."
             },
             {
               "title": "Häuser mit Garten und Pool zwischen Olivenbäumen",

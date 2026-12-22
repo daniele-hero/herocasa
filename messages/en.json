@@ -21,9 +21,9 @@
     "primaryCta": "Get a free valuation",
     "secondaryCta": "How it works",
     "trust": "No setup fee · No commitment · Reply within 48 hours",
-    "statLabel": "Average yield 2026",
+    "statLabel": "Average uplift 2026",
     "statValue": "+24%",
-    "statMeta": "for portfolios moved to our management, vs. self-management the year before.",
+    "statMeta": "for homes that moved to our management, compared with self-management the year before.",
     "closeForm": "Close"
   },
   "trustBar": [
@@ -47,17 +47,17 @@
   "manifesto": {
     "eyebrow": "Who we are",
     "paragraphOne": "Herocasa was born on Lake Garda from the direct experience of people who own a second home and know how complex it is to turn it into revenue <em>without giving up their time</em>.",
-    "paragraphTwo": "We are not a portal, not an OTA. We are a local team that answers the phone, meets your guests, knows the trusted plumber in every town on the lake — and leaves the house exactly as you handed it over.",
+    "paragraphTwo": "We are not a portal or a booking platform. We are a local team that answers the phone, meets your guests and knows a trusted plumber in every town on the lake — and hands your home back exactly as you entrusted it to us.",
     "signature": "Team Herocasa · Lake Garda"
   },
   "services": {
     "eyebrow": "Services for owners",
     "titleOne": "Everything you need,",
     "titleTwo": "nothing to worry about.",
-    "intro": "Six work streams, one point of contact. Managing your home is one service, not a series of quotes.",
+    "intro": "Six areas of work, one point of contact. Managing your home is a single service, not a series of quotes.",
     "list": [
       {
-        "title": "Full bureaucracy management",
+        "title": "All the paperwork, taken care of",
         "body": "CIN registration, SUAP filings, police notifications, ISTAT, tourist tax, flat-rate tax. All compliant, so you never have to think about it again.",
         "link": "What we manage"
       },
@@ -73,17 +73,17 @@
       },
       {
         "title": "Professional cleaning & linen",
-        "body": "In-house trained cleaning team, rented linen sheets, quality check after every check-out. The house is always ready.",
+        "body": "In-house trained cleaning team, rented linen, quality check after every check-out. The house is always as ready as the first time.",
         "link": "Cleaning standards"
       },
       {
         "title": "Maintenance & small repairs",
-        "body": "Network of trusted craftsmen in every town on the lake. Coordination, transparent quotes, approval above threshold.",
-        "link": "Craftsman network"
+        "body": "A network of trusted tradespeople in every town on the lake. Coordination, transparent quotes and real care.",
+        "link": "Our tradespeople"
       },
       {
         "title": "Transparent monthly reports",
-        "body": "Owner dashboard with occupancy, gross revenue, costs, net. Downloadable statement every month. Honest reporting on your asset.",
+        "body": "Owner dashboard with occupancy, gross revenue, costs and net income. A statement to download every month. Honest figures about your home.",
         "link": "See an example"
       }
     ]
@@ -106,13 +106,13 @@
       },
       {
         "title": "Onboarding & listing",
-        "body": "Transparent contract, professional photos, staging, channel opening. Nothing to do on your side.",
+        "body": "Transparent contract, professional photos, staging, launch on the booking platforms. Nothing for you to do.",
         "duration": "Duration: 2-3 weeks"
       },
       {
         "title": "Management & reporting",
-        "body": "From here on, silence. Every month a report and a bank transfer. You come back to your house whenever you want.",
-        "duration": "Ongoing, always."
+        "body": "From here on, you can relax. Every month you receive a statement and a bank transfer. You come back to your home whenever you want.",
+        "duration": "Ongoing."
       }
     ]
   },
@@ -162,7 +162,7 @@
       },
       {
         "name": "Apartment in Sirmione",
-        "meta": "Three-room · Old town",
+        "meta": "Two-bedroom · Old town",
         "metric": "92%",
         "metricLabel": "occupancy 2026"
       },
@@ -228,7 +228,7 @@
     "eyebrow": "Free valuation",
     "titleOne": "What could your home",
     "titleTwo": "on Lake Garda earn?",
-    "intro": "Fill in the form: we analyse town, property type, potential — and send you a reasoned estimate within 48 hours. No commitment, no cold call.",
+    "intro": "Fill in the form: we look at the town, property type and potential of your home and send you a reasoned estimate within 48 hours — no obligation.",
     "form": {
       "name": "Full name",
       "email": "Email",
@@ -263,12 +263,12 @@
         "Pet-friendly"
       ],
       "notes": "Notes (optional)",
-      "notesPlaceholder": "Square meters, particulars, yield targets, personal use plans...",
+      "notesPlaceholder": "Size in square metres, special features, income goals, planned personal use...",
       "submit": "Request valuation",
       "legal": "GDPR compliant · No commitment · Free",
       "otherZone": "Nearby areas",
       "stepOne": "The property",
-      "stepTwo": "Who to call",
+      "stepTwo": "Your contact details",
       "next": "Continue",
       "back": "Back",
       "emailOptional": "Email (optional)",
@@ -337,7 +337,7 @@
     "list": [
       {
         "q": "How much will I earn with Herocasa?",
-        "a": "It depends on town, type, seasonality and state of the property. On average, owners moving from self-managed listings see <em>net yield grow 20-35% in the first year</em>. The free valuation will give you a reasoned estimate based on your real coordinates."
+        "a": "It depends on the town, property type, season and condition of the home. On average, owners who entrust us with a home they used to let themselves see <em>net income grow by 20-35% in the first year</em>. The free valuation gives you a reasoned estimate for your actual situation."
       },
       {
         "q": "What are your fees?",
@@ -353,7 +353,7 @@
       },
       {
         "q": "What if a guest damages something?",
-        "a": "We inspect the property after every check-out. Small damage is refunded from the deposit. Bigger damage triggers Airbnb AirCover or our supplementary insurance for direct bookings. Either way, <em>you get the house back in the state you handed it to us</em>, or the equivalent refund."
+        "a": "We inspect the property after every check-out. Small damage is covered by the deposit. For bigger damage, the booking platforms' insurance cover applies. Either way, <em>you get your home back in the condition you entrusted it to us</em>."
       },
       {
         "q": "Which portals do you publish on?",
@@ -361,7 +361,7 @@
       },
       {
         "q": "Who pays utilities and routine maintenance?",
-        "a": "Utilities remain in the owner's name and are settled in the monthly report based on actual consumption. Routine maintenance (small work under an agreed threshold) is advanced by us and itemised in the report. Anything above threshold is always approved in advance."
+        "a": "Utility contracts stay in the owner's name and the owner pays for them. We take care of on-site assistance and minor routine maintenance, itemised in the statement every month. For work above the agreed amount, we always ask for your approval first."
       },
       {
         "q": "How does the monthly report work?",
@@ -373,7 +373,7 @@
     "eyebrow": "Contact",
     "titleOne": "Let's talk,",
     "titleTwo": "at your pace.",
-    "body": "If you prefer direct contact without filling out a form, we are reachable in traditional ways. We reply within one business day.",
+    "body": "If you prefer to talk to us directly, without filling in a form, here is how to reach us. We reply within 2-4 hours.",
     "emailLabel": "Write to us",
     "phoneLabel": "Call us",
     "hoursLabel": "Hours",
@@ -381,10 +381,10 @@
     "callCta": {
       "eyebrow": "Discovery call",
       "title": "Thirty minutes to see if we can help.",
-      "body": "Before the site visit, we suggest a thirty-minute call to understand your property, your goals, whether Herocasa is the right partner. If we're not, we'll say so.",
+      "body": "Before the site visit, we suggest a thirty-minute call to understand your property and your goals, and whether Herocasa is the right partner for you. If we're not, we'll tell you.",
       "bullets": [
         "No cost, no commitment",
-        "Led by a senior lead, not a sales rep",
+        "You speak with an experienced manager, not a salesperson",
         "Slots available in the next five days"
       ],
       "cta": "Book a call",
@@ -459,7 +459,7 @@
           }
         ],
         "local": {
-          "area": "Our office is right here in Peschiera del Garda. We work across the whole comune: the old town inside the fortress and the lakefront; San Benedetto di Lugana, on the lake towards Sirmione among the Lugana vineyards; Broglie and the inland areas. We are minutes from every home, and our Castelnuovo office is close by too.",
+          "area": "Our office is right here in Peschiera del Garda. We work across the whole municipality: the old town inside the fortress and the lakefront; San Benedetto di Lugana, on the lake towards Sirmione among the Lugana vineyards; Broglie and the inland areas. We are minutes from every home, and our Castelnuovo office is close by too.",
           "houses": [
             {
               "title": "Apartments in the old town and near the station",
@@ -476,7 +476,7 @@
           ],
           "faq": [
             {
-              "q": "Do you manage homes across the whole comune of Peschiera?",
+              "q": "Do you manage homes across the whole of Peschiera?",
               "a": "Yes: the old town, the lakefront, San Benedetto di Lugana, Broglie and the inland areas. Our office is right here in Peschiera, so we are minutes from every home."
             },
             {
@@ -515,7 +515,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the old town inside the walls and the lakefront; Pacengo, on the lake towards Peschiera and close to the theme parks; Colà, inland among olive groves and vineyards, with its thermal park. Our offices in Peschiera del Garda and Castelnuovo del Garda are about 15 minutes away, so we are on site quickly for guests and for anything unexpected.",
+          "area": "We work across the whole municipality: the old town inside the walls and the lakefront; Pacengo, on the lake towards Peschiera and close to the theme parks; Colà, inland among olive groves and vineyards, with its thermal park. Our offices in Peschiera del Garda and Castelnuovo del Garda are about 15 minutes away, so we are on site quickly for guests and for anything unexpected.",
           "houses": [
             {
               "title": "Apartments in the old town and on the lakefront",
@@ -533,7 +533,7 @@
           "faq": [
             {
               "q": "Do you also manage homes in Pacengo and Colà?",
-              "a": "Yes. We work across the whole comune of Lazise, from the old town to Pacengo and Colà, and in the surrounding area. Our offices in Peschiera and Castelnuovo are about 15 minutes away."
+              "a": "Yes. We work across the whole of Lazise, from the old town to Pacengo and Colà, and in the surrounding area. Our offices in Peschiera and Castelnuovo are about 15 minutes away."
             },
             {
               "q": "Does renting in Lazise only work in summer?",
@@ -627,7 +627,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the town centre with its lakefront and harbour; Cisano, on the lake towards Lazise; Calmasino, in the hills among vineyards and olive groves. Our offices in Peschiera del Garda and Castelnuovo del Garda are about 20 minutes away, so we are on site quickly for guests and for anything unexpected.",
+          "area": "We work across the whole municipality: the town centre with its lakefront and harbour; Cisano, on the lake towards Lazise; Calmasino, in the hills among vineyards and olive groves. Our offices in Peschiera del Garda and Castelnuovo del Garda are about 20 minutes away, so we are on site quickly for guests and for anything unexpected.",
           "houses": [
             {
               "title": "Apartments in the centre and on the lakefront",
@@ -645,7 +645,7 @@
           "faq": [
             {
               "q": "Do you also manage homes in Cisano and Calmasino?",
-              "a": "Yes. We work across the whole comune of Bardolino, from the centre to Cisano and Calmasino, and in the surrounding area. Our offices in Peschiera and Castelnuovo are about 20 minutes away."
+              "a": "Yes. We work across the whole of Bardolino, from the centre to Cisano and Calmasino, and in the surrounding area. Our offices in Peschiera and Castelnuovo are about 20 minutes away."
             },
             {
               "q": "Does renting in Bardolino work after the summer too?",
@@ -700,7 +700,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the old town with the old harbour, the castle and the lakefront; Rivoltella, on the lake towards Sirmione, with its small marina and beaches; San Martino della Battaglia, inland among the Lugana vineyards; Centenaro, Montonale and the hills. We are on site quickly for guests and for anything unexpected.",
+          "area": "We work across the whole municipality: the old town with the old harbour, the castle and the lakefront; Rivoltella, on the lake towards Sirmione, with its small marina and beaches; San Martino della Battaglia, inland among the Lugana vineyards; Centenaro, Montonale and the hills. We are on site quickly for guests and for anything unexpected.",
           "houses": [
             {
               "title": "Apartments in the town centre and near the station",
@@ -717,7 +717,7 @@
           ],
           "faq": [
             {
-              "q": "Do you manage homes across the whole comune of Desenzano?",
+              "q": "Do you manage homes across the whole of Desenzano?",
               "a": "Yes: the old town, the lakefront, Rivoltella, San Martino della Battaglia, Centenaro, Montonale and the hills."
             },
             {
@@ -773,7 +773,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the old town and the lakefront on the bay; Punta San Vigilio and the Baia delle Sirene, towards Torri; the hills behind the town, towards the Rocca di Garda, among olive groves and vineyards. We are on site quickly for guests and for anything unexpected.",
+          "area": "We work across the whole municipality: the old town and the lakefront on the bay; Punta San Vigilio and the Baia delle Sirene, towards Torri; the hills behind the town, towards the Rocca di Garda, among olive groves and vineyards. We are on site quickly for guests and for anything unexpected.",
           "houses": [
             {
               "title": "Apartments in the old town and on the lakefront",
@@ -790,7 +790,7 @@
           ],
           "faq": [
             {
-              "q": "Do you manage homes across the whole comune of Garda?",
+              "q": "Do you manage homes across the whole of Garda?",
               "a": "Yes: the old town, the lakefront, Punta San Vigilio, the Baia delle Sirene and the hills towards the Rocca."
             },
             {
@@ -829,7 +829,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the village with its Scaliger castle, the harbour and the lakefront; Pai, on the lake towards Brenzone, quiet and with beaches; Albisano, in the hills, with one of the finest terraces over the lake; Crero and the areas among the olive groves. For small emergencies we work with trusted local tradespeople.",
+          "area": "We work across the whole municipality: the village with its Scaliger castle, the harbour and the lakefront; Pai, on the lake towards Brenzone, quiet and with beaches; Albisano, in the hills, with one of the finest terraces over the lake; Crero and the areas among the olive groves. For small emergencies we work with trusted local tradespeople.",
           "houses": [
             {
               "title": "Apartments in the village and near the harbour",
@@ -846,7 +846,7 @@
           ],
           "faq": [
             {
-              "q": "Do you manage homes across the whole comune of Torri del Benaco?",
+              "q": "Do you manage homes across the whole of Torri del Benaco?",
               "a": "Yes: the village, the lakefront, Pai, Albisano, Crero and the hills."
             },
             {
@@ -885,7 +885,7 @@
           }
         ],
         "local": {
-          "area": "We work across the whole comune: the old town below the Scaliger castle and the harbour; Cassone, a small village on the lake to the south; Navene and Val di Sogno, with the quietest beaches and bays; the hillside at the foot of Monte Baldo. For small emergencies we work with trusted local tradespeople.",
+          "area": "We work across the whole municipality: the old town below the Scaliger castle and the harbour; Cassone, a small village on the lake to the south; Navene and Val di Sogno, with the quietest beaches and bays; the hillside at the foot of Monte Baldo. For small emergencies we work with trusted local tradespeople.",
           "houses": [
             {
               "title": "Apartments in the old town",
@@ -902,7 +902,7 @@
           ],
           "faq": [
             {
-              "q": "Do you manage homes across the whole comune of Malcesine?",
+              "q": "Do you manage homes across the whole of Malcesine?",
               "a": "Yes: the old town, the lakefront, Cassone, Navene, Val di Sogno and the hillside. Locally we work with trusted tradespeople."
             },
             {

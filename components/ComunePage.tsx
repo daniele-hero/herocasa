@@ -33,7 +33,8 @@ export default function ComunePage({ slug, content }: { slug: ComuneSlug; conten
   const { name, photo } = COMUNI[slug];
 
   const { intro1, highlights, local } = content;
-  const testimonial = (tTestimonials.raw('testimonials') as Testimonial[]).find((x) => x.role.includes(name));
+  // Match the whole town name ("… a Garda"), or Garda would get the owner from Peschiera del Garda.
+  const testimonial = (tTestimonials.raw('testimonials') as Testimonial[]).find((x) => x.role.endsWith(` a ${name}`) || x.role.endsWith(` in ${name}`));
 
   return (
     <>
