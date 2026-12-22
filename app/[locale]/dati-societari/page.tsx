@@ -7,10 +7,10 @@ import { policyMetadata } from '@/lib/policy-metadata';
 /**
  * Company details required by art. 2250 c.c. and art. 35 DPR 633/72.
  * Noindex (see policyMetadata): the owner wants the company and the brand kept apart in search.
- * TODO: REA number (company set up mid-December 2026, not assigned yet) (capital is fully paid up).
+ * REA VR-482047 (Registro Imprese di Verona, iscrizione 21/12/2026); capital fully paid up.
  */
-// REA: null until assigned; each locale shows "being assigned" meanwhile.
-const REA: string | null = null;
+// REA from the visura of 21/12/2026.
+const REA: string | null = 'VR-482047';
 const ADDRESS = 'Via del Fante 9, 37014 Castelnuovo del Garda (VR)';
 const VAT = '05244200233';
 
