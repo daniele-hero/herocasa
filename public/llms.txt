@@ -41,7 +41,7 @@ Province di Verona, Brescia, Mantova e Trento (Alto Garda trentino): le localit√
 - [Brenzone sul Garda](https://herocasa.it/it/gestione-affitti-brevi/brenzone-sul-garda): gestione affitti brevi a Brenzone sul Garda
 - [Costermano sul Garda](https://herocasa.it/it/gestione-affitti-brevi/costermano-sul-garda): gestione affitti brevi a Costermano sul Garda
 - [Cavaion Veronese](https://herocasa.it/it/gestione-affitti-brevi/cavaion-veronese): gestione affitti brevi a Cavaion Veronese
-- [Affi](https://herocasa.it/it/gestione-affitti-brevi/affi): gestione affitti brevi a Affi
+- [Affi](https://herocasa.it/it/gestione-affitti-brevi/affi): gestione affitti brevi ad Affi
 - [Caprino Veronese](https://herocasa.it/it/gestione-affitti-brevi/caprino-veronese): gestione affitti brevi a Caprino Veronese
 - [San Zeno di Montagna](https://herocasa.it/it/gestione-affitti-brevi/san-zeno-di-montagna): gestione affitti brevi a San Zeno di Montagna
 - [Pastrengo](https://herocasa.it/it/gestione-affitti-brevi/pastrengo): gestione affitti brevi a Pastrengo
@@ -61,7 +61,7 @@ Province di Verona, Brescia, Mantova e Trento (Alto Garda trentino): le localit√
 - [Montichiari](https://herocasa.it/it/gestione-affitti-brevi/montichiari): gestione affitti brevi a Montichiari
 - [Riva del Garda](https://herocasa.it/it/gestione-affitti-brevi/riva-del-garda): gestione affitti brevi a Riva del Garda
 - [Nago-Torbole](https://herocasa.it/it/gestione-affitti-brevi/nago-torbole): gestione affitti brevi a Nago-Torbole
-- [Arco](https://herocasa.it/it/gestione-affitti-brevi/arco): gestione affitti brevi a Arco
+- [Arco](https://herocasa.it/it/gestione-affitti-brevi/arco): gestione affitti brevi ad Arco
 - [Tenno](https://herocasa.it/it/gestione-affitti-brevi/tenno): gestione affitti brevi a Tenno
 - [Ledro](https://herocasa.it/it/gestione-affitti-brevi/ledro): gestione affitti brevi a Ledro
 - [Dro](https://herocasa.it/it/gestione-affitti-brevi/dro): gestione affitti brevi a Dro

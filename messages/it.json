@@ -303,7 +303,7 @@
       "label": "Stima orientativa · Prima analisi",
       "suffix": "/anno",
       "explanation": "Potenziale stimato di ricavi netti annui per un immobile con queste caratteristiche nella zona indicata. È un valore indicativo: in chiamata ti spieghiamo da cosa dipende e quanto può rendere davvero la tua casa.",
-      "confirmation": "Abbiamo ricevuto la tua richiesta. Ti contatteremo entro 48h con la stima per il tuo immobile a {comune}.",
+      "confirmation": "Abbiamo ricevuto la tua richiesta. Ti contatteremo entro 48h con la stima per il tuo immobile {comune, select, Affi {ad} Arco {ad} other {a}} {comune}.",
       "upTo": "fino a"
     },
     "side": {
@@ -430,17 +430,17 @@
   "zonePages": {
     "breadcrumbHome": "Home",
     "eyebrow": "Gestione affitti brevi",
-    "h1": "Gestione affitti brevi a {name}",
-    "intro2": "A {name} ci occupiamo di tutto: pratiche e burocrazia, prezzi aggiornati ogni giorno, accoglienza degli ospiti, pulizie e manutenzione. Tu ricevi ogni mese il rendiconto e il bonifico, e la casa resta tua quando vuoi usarla.",
+    "h1": "Gestione affitti brevi {name, select, Affi {ad} Arco {ad} other {a}} {name}",
+    "intro2": "{name, select, Affi {Ad} Arco {Ad} other {A}} {name} ci occupiamo di tutto: pratiche e burocrazia, prezzi aggiornati ogni giorno, accoglienza degli ospiti, pulizie e manutenzione. Tu ricevi ogni mese il rendiconto e il bonifico, e la casa resta tua quando vuoi usarla.",
     "highlightsEyebrow": "Il mercato locale",
-    "highlightsTitle": "Perché affittare a {name}",
-    "testimonialEyebrow": "Un proprietario a {name}",
-    "localAreaTitle": "Dove lavoriamo a {name}",
+    "highlightsTitle": "Perché affittare {name, select, Affi {ad} Arco {ad} other {a}} {name}",
+    "testimonialEyebrow": "Un proprietario {name, select, Affi {ad} Arco {ad} other {a}} {name}",
+    "localAreaTitle": "Dove lavoriamo {name, select, Affi {ad} Arco {ad} other {a}} {name}",
     "localHousesTitle": "Le case che rendono di più",
     "otherZonesTitle": "Gestiamo anche a",
     "imageAlt": "Un immobile gestito da Herocasa sul Lago di Garda",
-    "metaTitle": "Gestione affitti brevi a {name} | Herocasa",
-    "metaDescription": "Hai una seconda casa a {name}? Herocasa gestisce i tuoi affitti brevi: burocrazia, prezzi, ospiti, pulizie. Valutazione gratuita entro 48 ore.",
+    "metaTitle": "Gestione affitti brevi {name, select, Affi {ad} Arco {ad} other {a}} {name} | Herocasa",
+    "metaDescription": "Hai una seconda casa {name, select, Affi {ad} Arco {ad} other {a}} {name}? Herocasa gestisce i tuoi affitti brevi: burocrazia, prezzi, ospiti, pulizie. Valutazione gratuita entro 48 ore.",
     "list": {
       "peschiera-del-garda": {
         "intro1": "Peschiera del Garda è la porta d'ingresso del lago: la stazione sulla linea Milano–Venezia, il casello autostradale e i parchi a tema a pochi minuti portano ospiti per buona parte dell'anno, non solo in alta stagione.",
