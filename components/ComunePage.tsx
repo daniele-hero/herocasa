@@ -21,15 +21,18 @@ type Testimonial = { quote: string; author: string; role: string };
 /** Optional, only for some comuni: where we work (frazioni, distance from the offices), which homes earn most, local FAQ. */
 type Local = { area: string; houses: Highlight[]; faq: { q: string; a: string }[] };
 
+/** Texts of one comune (zonePages.list.<slug>), passed by the server page so the others stay out of the HTML. */
+export type ComuneContent = { intro1: string; highlights: Highlight[]; local?: Local };
+
 /** Landing page for one comune: local intro + highlights, then the shared sections with the town pre-selected in the forms. */
-export default function ComunePage({ slug }: { slug: ComuneSlug }) {
+export default function ComunePage({ slug, content }: { slug: ComuneSlug; content: ComuneContent }) {
   const locale = useLocale();
   const t = useTranslations('zonePages');
   const tZones = useTranslations('zones');
   const tTestimonials = useTranslations();
   const { name, photo } = COMUNI[slug];
 
-  const { highlights, local } = t.raw(`list.${slug}`) as { highlights: Highlight[]; local?: Local };
+  const { intro1, highlights, local } = content;
   const testimonial = (tTestimonials.raw('testimonials') as Testimonial[]).find((x) => x.role.includes(name));
 
   return (
@@ -50,7 +53,7 @@ export default function ComunePage({ slug }: { slug: ComuneSlug }) {
               {t('h1', { name })}
             </h1>
             <p className="max-w-[56ch]" style={{ fontSize: 'clamp(17px, 1.25vw, 20px)', lineHeight: 1.6, color: 'var(--olive-90)' }}>
-              {t(`list.${slug}.intro1`)}
+              {intro1}
             </p>
             <p className="max-w-[56ch]" style={{ fontSize: 'clamp(16px, 1.1vw, 18px)', lineHeight: 1.6, color: 'var(--olive-70)' }}>
               {t('intro2', { name })}

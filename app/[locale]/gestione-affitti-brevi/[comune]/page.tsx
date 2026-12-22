@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import ComunePage from '@/components/ComunePage';
+import ComunePage, { type ComuneContent } from '@/components/ComunePage';
 import { routing } from '@/lib/routing';
 import { COMUNI, FRAZIONI, comuneParams, comunePath, isComuneSlug } from '@/lib/comuni';
 
@@ -77,7 +77,7 @@ export default async function Page({ params }: Params) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <ComunePage slug={comune} />
+      <ComunePage slug={comune} content={t.raw(`list.${comune}`) as ComuneContent} />
     </>
   );
 }

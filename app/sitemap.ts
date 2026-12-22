@@ -6,6 +6,9 @@ import type { Locale } from '@/lib/routing';
 
 const SITE_URL = 'https://herocasa.it';
 
+/** Last real change to the page texts. Update it only with content changes, not at every deploy: a new date asks Google to recrawl. */
+const CONTENT_UPDATED = '2026-12-16';
+
 type Page = {
   /** Path per locale; locales missing from the map don't have this page. */
   path: (locale: string) => string;
@@ -28,12 +31,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...PUBLISHED_GUIDES.map((g): Page => ({ path: (l) => guidePath(l as Locale, g), locales: all, changeFrequency: 'monthly', priority: 0.7 })),
   ];
 
-  const now = new Date();
   return pages.flatMap((page) => {
     const languages = Object.fromEntries(page.locales.map((l) => [l, `${SITE_URL}${page.path(l)}`]));
     return page.locales.map((l) => ({
       url: `${SITE_URL}${page.path(l)}`,
-      lastModified: now,
+      lastModified: CONTENT_UPDATED,
       changeFrequency: page.changeFrequency,
       priority: page.priority,
       alternates: { languages },

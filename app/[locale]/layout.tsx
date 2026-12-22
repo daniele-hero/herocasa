@@ -106,7 +106,11 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
-  const messages = await getMessages();
+  // The provider's messages are serialized into every page: leave out the texts of the 45 comune
+  // pages, each of which gets its own from the server (ComunePage's `content`).
+  const allMessages = await getMessages();
+  const { list: _comuneTexts, ...zoneLabels } = allMessages.zonePages as Record<string, unknown>;
+  const messages = { ...allMessages, zonePages: zoneLabels } as typeof allMessages;
 
   const localBusinessSchema = {
     '@context': 'https://schema.org',
